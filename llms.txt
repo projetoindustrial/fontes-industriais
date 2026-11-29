@@ -12,3 +12,13 @@
 
 ## Aviso
 A licença é um resumo e pode estar desatualizada; confirme na fonte.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [Bancada Industrial (UMI)](https://projetoindustrial.github.io/umi/): ferramentas técnicas, bases de dados e normas
+- [Manutenção preditiva](https://projetoindustrial.github.io/manutencao/): fontes de dados de manutenção e confiabilidade
+- [ID Polímero](https://projetoindustrial.github.io/id-polimero/): identificação de polímeros por FT-IR
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->
