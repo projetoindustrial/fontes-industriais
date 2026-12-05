@@ -168,5 +168,6 @@ if(!F.length){var d=document.createElement("div");d.className="ds-empty";var t=d
 fetch("./data.json").then(function(a){return a.json()}).then(function(d){D=d;D.forEach(function(x){x._s=norm(x.n+" "+x.d+" "+x.t)});opts($("ft"),"t");opts($("fy"),"y");var ck={};D.forEach(function(x){ck[x.k]=(ck[x.k]||0)+1});Array.prototype.forEach.call($("fk").options,function(o){if(o.value&&ck[o.value])o.textContent+=" ("+ck[o.value]+")"});["q","ft","fy","fk"].forEach(function(i){$(i).addEventListener("input",run)});$("mais").addEventListener("click",more);run()}).catch(function(){$("n").textContent="Não foi possível carregar a lista. Tente recarregar a página."});
 })();
 </script>
+<nav aria-label="Veja também" style="max-width:720px;margin:24px auto;padding:0 16px 24px;font-size:.9rem"><strong>Veja também:</strong> <a href="https://projetoindustrial.github.io/playbooks-de-ativo/">Playbooks de Ativo</a></nav>
 </body>
 </html>
