@@ -1,6 +1,6 @@
 # Fontes de dados industriais
 
-> 446 fontes de dados abertas em 14 temas; licença aberta identificada em 287, acesso aberto com licença não informada em 142, com restrição em 17.
+> 446 fontes de dados abertas em 14 temas; licença aberta identificada em 292, acesso aberto com licença não informada em 137, com restrição em 17.
 
 ## Páginas
 - [Temas](https://projetoindustrial.github.io/fontes-industriais/temas/)
@@ -193,7 +193,7 @@ Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Lice
 Framework que carrega dados de confiabilidade (MTBF, MTTR) de arquivos CSV baseados em OREDA
 
 ## NREL Wind Turbine Gearbox Vibration Benchmark
-Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://catalog.data.gov/dataset/wind-turbine-gearbox-condition-monitoring-vibration-analysis-benchmarking-datasets
+Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://catalog.data.gov/dataset/wind-turbine-gearbox-condition-monitoring-vibration-analysis-benchmarking-datasets
 Vibração de gearbox de turbina eólica (dinamômetro + campo) | Gearbox de turbina eólica (saudável e danificado) | Acelerômetros (múltiplos eixos), RPM do high-speed shaft
 
 ## PHM Data Challenge 2022 — Rock Drill Fault Classification (Epiroc/Linköping Univ.)
@@ -209,7 +209,7 @@ Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Lice
 Dataset real de falhas de componente de motor de caminhão SCANIA
 
 ## SECOM - Semiconductor Manufacturing Process Data
-Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://archive.ics.uci.edu/ml/datasets/SECOM
+Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://archive.ics.uci.edu/ml/datasets/SECOM
 Dados de manufatura de semicondutores para quality prediction | Processo de fabricação de semicondutores | 590 features de sensores, pass/fail label
 
 ## UK HSE ROGI (Offshore Oil and Gas Incident)
@@ -353,7 +353,7 @@ Tema: Equipamentos e datasheets | Tipo: Norma/Padrão técnico | Licença: Licen
 Calculos de dimensionamento, automacao de engenharia, conformidade ASME
 
 ## Awesome Bearing Datasets (Curadoria)
-Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://github.com/VictorBauler/awesome-bearing-dataset
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: MIT (repositório; pode não cobrir os dados) | Link: https://github.com/VictorBauler/awesome-bearing-dataset
 Bearings
 
 ## Batch Distillation Anomaly Detection Dataset (TU Munich)
@@ -389,7 +389,7 @@ Tema: Equipamentos e datasheets | Tipo: Dataset operacional (dados reais) | Lice
 Dados de degradação de precisão posicional de braço robótico (Universal Robot UR5) sob diferentes condições de temperatura/carga/velocidade posição TCP e dados de controlador por junta
 
 ## DOE Gearbox Fault Diagnosis Data
-Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://data.openei.org/submissions/623
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://data.openei.org/submissions/623
 Falha de trinca em gearbox | Gearbox de dois estágios | Vibração, torque, rotação
 
 ## DUDU-BLDC: Brushless DC Motor with Degrading Magnets
@@ -441,7 +441,7 @@ Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença
 Multi-modal motor fault diagnosis com 24 tipos de falha | Motor de indução trifásico assíncrono | Speed (key-phase), torque (Nm), motor_vibration_X/Y/Z (0.1g), motor_current_A/B/C (0.1A)
 
 ## MetroPT-3 Dataset
-Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://archive.ics.uci.edu/dataset/791/metropt+3+dataset
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://archive.ics.uci.edu/dataset/791/metropt+3+dataset
 Compressor ferroviário em operação real | Compressor de ar (contexto ferroviário) | Pressão, temperatura, corrente, válvulas
 
 ## MOSTR - Modular Open-Source Stirred Tank Reactor (IoT)
