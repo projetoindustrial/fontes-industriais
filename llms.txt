@@ -1,6 +1,6 @@
 # Fontes de dados industriais
 
-> 555 fontes de dados abertas em 14 temas; licença aberta identificada em 343, acesso aberto com licença não informada em 193, com restrição em 19.
+> 555 fontes de dados abertas em 14 temas; licença aberta identificada em 346, acesso aberto com licença não informada em 189, com restrição em 20.
 
 ## Páginas
 - [Temas](https://projetoindustrial.github.io/fontes-industriais/temas/)
