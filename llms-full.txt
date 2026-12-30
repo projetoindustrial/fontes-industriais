@@ -1,6 +1,6 @@
 # Fontes de dados industriais
 
-> 555 fontes de dados abertas em 14 temas; licença aberta identificada em 343, acesso aberto com licença não informada em 193, com restrição em 19.
+> 555 fontes de dados abertas em 14 temas; licença aberta identificada em 346, acesso aberto com licença não informada em 189, com restrição em 20.
 
 ## Páginas
 - [Temas](https://projetoindustrial.github.io/fontes-industriais/temas/)
@@ -365,7 +365,7 @@ Tema: Equipamentos e datasheets | Tipo: Dataset operacional (dados reais) | Lice
 Dados de degradação de bateria sob perfis de corrente fixos/arbitrários
 
 ## Centrifugal Pump Multi-Fault Vibration Dataset (Long-Tailed)
-Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/63gjxpn7s6
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://data.mendeley.com/datasets/63gjxpn7s6
 Vibração de bomba centrífuga com falhas simples e compostas | Bomba centrífuga em bancada de teste | Vibração (2 kHz sampling), saudável, single-fault, compound-fault
 
 ## Condition Monitoring of Hydraulic Systems
@@ -481,7 +481,7 @@ Tema: Equipamentos e datasheets | Tipo: Dataset operacional (dados reais) | Lice
 Boilers
 
 ## Paderborn University Bearing Dataset
-Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://mb.uni-paderborn.de/kat/forschung/datacenter/bearing-datacenter/
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: CC BY-NC 4.0 (uso não comercial) | Link: https://mb.uni-paderborn.de/kat/forschung/datacenter/bearing-datacenter/
 Falhas artificiais e naturais | Rolamentos | Vibração, corrente do motor
 
 ## Panasonic 18650PF Li-ion Battery Data
@@ -961,7 +961,7 @@ Tema: Materiais, corrosão e termodinâmica | Tipo: Imagem | Licença: CC BY | L
 2250 imagens de espuma de flotação em 45 categorias
 
 ## HTEM DB (NREL)
-Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://htem.nrel.gov/
+Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://htem.nrel.gov/
 Propriedades de thin films | Óxidos, nitretos, sulfetos, intermetálicos | Composição, estrutura, óptica, elétrica
 
 ## Metalurgica-data - Open Database
@@ -1733,7 +1733,7 @@ Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: D
 Investigações do Conselho de Segurança Holandês sobre desastres e acidentes, incluindo industriais
 
 ## eMARS / Seveso Accidents — domínio novo pós-migração 2026
-Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://industry.eea.europa.eu/seveso/accidents
+Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: CC BY (EEA, salvo indicação) | Link: https://industry.eea.europa.eu/seveso/accidents
 Acidentes maiores e near-misses (Diretiva Seveso); relatórios, lições aprendidas, dados UE.
 
 ## eNATECH (JRC)
