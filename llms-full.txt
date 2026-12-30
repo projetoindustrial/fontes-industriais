@@ -1,6 +1,6 @@
 # Fontes de dados industriais
 
-> 555 fontes de dados abertas em 14 temas; licença aberta identificada em 339, acesso aberto com licença não informada em 197, com restrição em 19.
+> 555 fontes de dados abertas em 14 temas; licença aberta identificada em 340, acesso aberto com licença não informada em 196, com restrição em 19.
 
 ## Páginas
 - [Temas](https://projetoindustrial.github.io/fontes-industriais/temas/)
@@ -569,7 +569,7 @@ Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença
 Ensaios acelerados até falha | Rolamentos (15 unidades) | Vibração em dois eixos, temperatura
 
 ## ZeMA Electromechanical Axis (EA) Dataset
-Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://doi.org/10.5281/zenodo.5185953
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://doi.org/10.5281/zenodo.5185953
 Dados de eixo eletromecânico para condition monitoring | Eixo eletromecânico (ZeMA gGmbH) | Corrente, tensão, posição, velocidade, temperatura, força
 
 ## A Multi-Stage Lithium-Ion Battery Aging Dataset (Stroebl et al., Siemens/Hoppecke/Munich Univ. Applied Sciences, 2024)
@@ -1441,7 +1441,7 @@ Tema: Química e materiais | Tipo: Dataset operacional (dados reais) | Licença:
 Dados reais de 1.451 lentes plásticas (road lenses): 13 parâmetros de processo + label de qualidade (4 classes)
 
 ## IR-NMR Multimodal Dataset
-Tema: Química e materiais | Tipo: Artigo/Metodologia | Licença: CC BY | Link: https://doi.org/10.5281/zenodo.16417648
+Tema: Química e materiais | Tipo: Artigo/Metodologia | Licença: CDLA Permissive 2.0 | Link: https://doi.org/10.5281/zenodo.16417648
 USPTO-Spectra espectros IR sintéticos para 177.461 moléculas extraídas de patentes (via dinâmica molecular + DFT + ML para predição de momento dipolar), mais deslocamentos químicos de RMN de ¹H/¹³C para um subconjunto de 1.255 moléculas…
 
 ## JARVIS-DFT (NIST)
