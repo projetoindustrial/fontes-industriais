@@ -1,6 +1,6 @@
 # Fontes de dados industriais
 
-> 555 fontes de dados abertas em 14 temas; licença aberta identificada em 340, acesso aberto com licença não informada em 196, com restrição em 19.
+> 555 fontes de dados abertas em 14 temas; licença aberta identificada em 343, acesso aberto com licença não informada em 193, com restrição em 19.
 
 ## Páginas
 - [Temas](https://projetoindustrial.github.io/fontes-industriais/temas/)
@@ -165,7 +165,7 @@ Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Lice
 Dataset sintético de manutenção industrial (ordens de serviço, eventos, falhas simuladas)
 
 ## Lab-Scale Vibration Analysis Dataset (Zenodo)
-Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://zenodo.org/record/7006575
+Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://zenodo.org/record/7006575
 Vibração de máquina em escala laboratorial | Máquina rotativa em bancada | Vibração, 4 condições: normal, unbalance, misalignment, bearing fault
 
 ## MaintIE - Information Extraction from Maintenance Short Texts — nlp-tlp
@@ -213,7 +213,7 @@ Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Lice
 Dados de manufatura de semicondutores para quality prediction | Processo de fabricação de semicondutores | 590 features de sensores, pass/fail label
 
 ## UK HSE ROGI (Offshore Oil and Gas Incident)
-Tema: Confiabilidade e manutenção | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.hse.gov.uk/offshore/omar/rogi.htm
+Tema: Confiabilidade e manutenção | Tipo: Base de dados institucional/governamental | Licença: Open Government Licence v3.0 | Link: https://www.hse.gov.uk/offshore/omar/rogi.htm
 Dados de liberação de hidrocarbonetos e falhas offshore
 
 ## UK HSE RR1186 - Failure rates pipelines
@@ -377,7 +377,7 @@ Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença
 Benchmark clássico de falhas | Rolamentos de motor de indução | Vibração, velocidade, carga
 
 ## CWRU Bearing Dataset (Zenodo - Corrected & Cleaned)
-Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://zenodo.org/records/10987113
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://zenodo.org/records/10987113
 Vibração de rolamentos saudáveis e com falhas (corrigido e limpo) | Motor 2 HP Reliance Electric, rolamentos com falhas EDM (0.007-0.040 polegadas) | Aceleração DE (12/48 kHz), FE (12 kHz), BA, 4 cargas (0-3 HP), 4 diâmetros de falha, 3…
 
 ## DATED: A Dataset of Centrifugal Compressors (MIT/EPFL)
