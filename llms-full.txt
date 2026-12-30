@@ -302,7 +302,7 @@ Dominio publico confirmado (re3data.org rotula licenca como "Public Domain") - o
 
 ## Espacenet (EPO)
 Tema: Economia, custos e mercado | Tipo: Relatório de mercado/preço | Licença: Acesso aberto, licença não informada | Link: https://worldwide.espacenet.com/
-Busca de patentes global; classificação CPC || Enriquecimento (PP-19, 2026-09-17): A interface do Espacenet dá acesso à pesquisa mundial de documentos de patentes e aos recursos de classificação e família de patentes da EPO. A fonte se…
+Busca de patentes global; classificação CPC
 
 ## Google Patents
 Tema: Economia, custos e mercado | Tipo: Relatório de mercado/preço | Licença: Acesso aberto, licença não informada | Link: https://patents.google.com/
@@ -574,7 +574,7 @@ Dados de eixo eletromecânico para condition monitoring | Eixo eletromecânico (
 
 ## A Multi-Stage Lithium-Ion Battery Aging Dataset (Stroebl et al., Siemens/Hoppecke/Munich Univ. Applied Sciences, 2024)
 Tema: Indústrias de processo | Tipo: Base de dados institucional/governamental | Licença: CC BY | Link: https://doi.org/10.6084/m9.figshare.25975315
-279 células de íon-lítio (Samsung INR21700-50E) sob 71 condições distintas de envelhecimento calendário+ciclo em 2 estágios experimentais (DoE full-factorial/Latin hypercube + pi-OED), 3 laboratórios (Siemens, Hoppecke, HM Munich) ||…
+279 células de íon-lítio (Samsung INR21700-50E) sob 71 condições distintas de envelhecimento calendário+ciclo em 2 estágios experimentais (DoE full-factorial/Latin hypercube + pi-OED), 3 laboratórios (Siemens, Hoppecke, HM Munich)
 
 ## ACS-based PO1. Plastic pyrolysis (1055kt/y Naphtha)
 Tema: Indústrias de processo | Tipo: Dataset sintético/simulado | Licença: CC BY | Link: https://zenodo.org/records/14894590
@@ -766,7 +766,7 @@ Tema: Indústrias de processo | Tipo: Dataset operacional (dados reais) | Licen�
 
 ## UNISIM-IV — Benchmark de Reservatório Carbonático (UNICAMP/CEPETRO)
 Tema: Indústrias de processo | Tipo: Dataset sintético/simulado | Licença: Licença aberta | Link: https://www.unisim.cepetro.unicamp.br/benchmarks/en/unisim-iv/overview
-Benchmark acadêmico de simulação de reservatório de petróleo (óleo leve carbonático, alto CO2, análogo a campos do pré-sal) 4 casos (2019/2022/2024/2026) com decks de simulação, histórico de produção/injeção e incertezas probabilísticas ||…
+Benchmark acadêmico de simulação de reservatório de petróleo (óleo leve carbonático, alto CO2, análogo a campos do pré-sal) 4 casos (2019/2022/2024/2026) com decks de simulação, histórico de produção/injeção e incertezas probabilísticas
 
 ## WM811K Wafer Maps
 Tema: Indústrias de processo | Tipo: Dataset operacional (dados reais) | Licença: CC0 | Link: https://www.kaggle.com/datasets/qingyi/wm811k-wafer-map
@@ -830,31 +830,31 @@ Resíduos equipamentos elétricos eletrônicos + maior fluxo material mundial Fr
 
 ## Wild SBOMs
 Tema: Logística e cadeia de suprimentos | Tipo: Software/Ferramenta | Licença: Acesso aberto, licença não informada | Link: https://zenodo.org
-78000+ arquivos SBOM únicos de 94M+ repositórios públicos || Enriquecimento (PP-19, 2026-09-17): O conjunto Wild SBOMs reúne mais de 78 mil SBOMs únicos provenientes de mais de 94 milhões de repositórios públicos, conforme a descrição…
+78000+ arquivos SBOM únicos de 94M+ repositórios públicos
 
 ## Bosch CNC Machining Dataset
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://github.com/boschresearch/CNC_Machining
-Benchmark para monitoramento de processo de máquinas CNC (dados de aceleração) || Enriquecimento (PP-19, 2026-09-17): 3 máquinas CNC (M01-M03) × 15 processos, acelerômetro triaxial Bosch CISS a 2kHz, 6 janelas de 6 meses…
+Benchmark para monitoramento de processo de máquinas CNC (dados de aceleração)
 
 ## Coating Defect Detection Dataset
 Tema: Manufatura e mecânica | Tipo: Imagem | Licença: CC BY | Link: https://zenodo.org/records/15166405
-2.697 imagens RGB, anotações YOLO e 3 classes de defeitos || Enriquecimento (PP-19, 2026-09-17): O registro Zenodo disponibiliza 2.697 imagens RGB de defeitos de coating, com anotações no formato YOLO e três classes de defeito. É uma fonte…
+2.697 imagens RGB, anotações YOLO e 3 classes de defeitos
 
 ## CoatingVision - Electrode Coating Defect
 Tema: Manufatura e mecânica | Tipo: Imagem | Licença: Acesso aberto, licença não informada | Link: https://figshare.com/articles/dataset/29260121
-Imagens de revestimento slot-die com defeitos (cracks delaminação pinholes) || Enriquecimento (PP-19, 2026-09-17): CoatingVision: 2.227 imagens de alta resolução, aplicação em eletrodos de bateria de íon-lítio, código aberto.
+Imagens de revestimento slot-die com defeitos (cracks delaminação pinholes)
 
 ## COMFI - Human Motion for Collaborative Robotics
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://journals.sagepub.com
-Dataset multimodal (86.5 GB) para captura de movimento sem marcadores || Enriquecimento (PP-19, 2026-09-17): COMFI: 4,5h de streams sincronizados multimodal para colaboração humano-robô/ergonomia; arquivos URDF escalados por participante…
+Dataset multimodal (86.5 GB) para captura de movimento sem marcadores
 
 ## Concrete Crack Images for Classification
 Tema: Manufatura e mecânica | Tipo: Imagem | Licença: CC BY | Link: https://data.mendeley.com/datasets/5y9wdsg2zt/2
-40.000 imagens de trinca em concreto pra classificação (Mendeley Data v2) || Enriquecimento (PP-19, 2026-09-17): 40.000 imagens 227×227px RGB (20k com trinca/20k sem), geradas de 458 fotos de alta resolução do campus METU, CC BY 4.0.
+40.000 imagens de trinca em concreto pra classificação (Mendeley Data v2)
 
 ## DeepPCB — PCB Defect Dataset
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: MIT | Link: https://github.com/tangsanli5201/DeepPCB
-1.500 pares de imagem (template sem defeito + imagem testada) de placas de circuito impresso, 6 classes de defeito (open, short, mousebite, spur, pin-hole, spurious copper), ~10.000 anotações || Enriquecimento (PP-19, 2026-09-17): DeepPCB…
+1.500 pares de imagem (template sem defeito + imagem testada) de placas de circuito impresso, 6 classes de defeito (open, short, mousebite, spur, pin-hole, spurious copper), ~10.000 anotações
 
 ## EYE_VR Dataset - VR Crane Operation
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://3dubu.es/gruarv/
@@ -862,7 +862,7 @@ Projeto GruaRV-Ready! (Universidade de Burgos, coordenado por David Checa Cruz, 
 
 ## HABIT Dataset
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: CC BY | Link: https://habit-dataset.github.io
-10563 episódios de manipulação bimanual em 60 tarefas com interação humano-robô || Enriquecimento (PP-19, 2026-09-17): HABIT: 10.563 episódios, 164,19h de manipulação bimanual, 60 tarefas, média 3,67 subtarefas robô + 4,30 humano/episódio.
+10563 episódios de manipulação bimanual em 60 tarefas com interação humano-robô
 
 ## Harmonized Workplace Injury Dataset (US)
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://dataverse.harvard.edu
@@ -878,27 +878,27 @@ Dataset tabular para retificação cilíndrica de anéis de pistão
 
 ## Industrial Production Time-Series Dataset from a Beverage Bottling Line (2022–2023)
 Tema: Manufatura e mecânica | Tipo: Artigo/Metodologia | Licença: CC BY | Link: https://zenodo.org/records/18146866
-Registros operacionais reais (IIoT) de uma linha industrial de envase de bebidas (jul/2022-fev/2023): produção, tempo de operação, eventos de parada e métricas de eficiência, horário/diário || Enriquecimento (PP-19, 2026-09-17): Registros…
+Registros operacionais reais (IIoT) de uma linha industrial de envase de bebidas (jul/2022-fev/2023): produção, tempo de operação, eventos de parada e métricas de eficiência, horário/diário
 
 ## Melt-Pool-Kinetics
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://www.nature.com/articles/s41597-025-05597-2
-Compilação de 32 datasets de 23 fontes (1.9 TB brutos) || Enriquecimento (PP-19, 2026-09-17): Melt-Pool-Kinetics consolida 32 datasets provenientes de 23 fontes, totalizando cerca de 1,9 TB de dados brutos. O diferencial é reunir medições…
+Compilação de 32 datasets de 23 fontes (1.9 TB brutos)
 
 ## Production Data Set for Five-Axis CNC Milling
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://doi.org/10.5281/zenodo.15735480
-Dataset extenso de fresamento CNC de 5 eixos com múltiplas trocas de setup || Enriquecimento (PP-19, 2026-09-17): Máquina Siemens 840D-SL 'Spinner U5-620', 3 produtos, 30 sessões (5 repetições × 6 combinações de changeover), 170 features…
+Dataset extenso de fresamento CNC de 5 eixos com múltiplas trocas de setup
 
 ## RAD (HUST, Cheng et al., IEEE CASE 2024)
 Tema: Manufatura e mecânica | Tipo: Artigo/Metodologia | Licença: CC BY | Link: https://github.com/hustCYQ/RAD-dataset
-Dataset robusto de detecção de anomalia visual industrial (RAD) vistas livres, iluminação desigual, coletas borradas, pra testar robustez de métodos de detecção de anomalia (estilo MVTec) || Enriquecimento (PP-19, 2026-09-17): O RAD contém…
+Dataset robusto de detecção de anomalia visual industrial (RAD) vistas livres, iluminação desigual, coletas borradas, pra testar robustez de métodos de detecção de anomalia (estilo MVTec)
 
 ## Real3D-AD
 Tema: Manufatura e mecânica | Tipo: Repositório agregador | Licença: CC BY | Link: https://github.com/M-3LAB/Real3D-AD
-Dataset de nuvens de pontos 3D de alta resolução para detecção de anomalias 1254 amostras, 12 categorias (Airplane, Car, Candybar, etc.), maior dataset de detecção de anomalia 3D de alta precisão até a publicação (NeurIPS 2023). ||…
+Dataset de nuvens de pontos 3D de alta resolução para detecção de anomalias 1254 amostras, 12 categorias (Airplane, Car, Candybar, etc.), maior dataset de detecção de anomalia 3D de alta precisão até a publicação (NeurIPS 2023).
 
 ## ReMAP SHM Database (TU Delft)
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://dataverse.nl
-Banco de dados de monitoramento de integridade estrutural de compósitos || Enriquecimento (PP-19, 2026-09-17): ReMAP: campanha de 2 anos em painel de aeronave sensorizado (TU Delft + Univ. Patras), primeira base pública mundial do tipo…
+Banco de dados de monitoramento de integridade estrutural de compósitos
 
 ## RH20T
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: MIT | Link: https://rh20t.github.io
@@ -910,7 +910,7 @@ Dados de espessura de filme sob diferentes parâmetros de processo
 
 ## RobustAD
 Tema: Manufatura e mecânica | Tipo: Imagem | Licença: CC BY | Link: https://github.com/jonathanwvd/awesome-industrial-datasets/blob/master/markdown/robustad.md
-Benchmark de robustez cross-domain (casting/PCB/retail) 4442 imagens, 3 casos de uso | Anomaly Detection/Defect Detection/Benchmark Suite | Real Production/Field, 2025, Hugging Face || Enriquecimento (PP-19, 2026-09-17): RobustAD: 4.442…
+Benchmark de robustez cross-domain (casting/PCB/retail) 4442 imagens, 3 casos de uso | Anomaly Detection/Defect Detection/Benchmark Suite | Real Production/Field, 2025, Hugging Face
 
 ## Veneer21 (Raute Corporation / Tampere University)
 Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: CC BY | Link: https://ieee-dataport.org/open-access/veneer21
@@ -922,7 +922,7 @@ Dataset de poses humanas para tarefas de manutenção virtual
 
 ## Water-Based Coated Wood Products Defect Dataset
 Tema: Manufatura e mecânica | Tipo: Imagem | Licença: CC BY | Link: https://zenodo.org/records/15679291
-13.400 imagens de defeitos reais de acabamento waterborne em produtos de madeira (arranhões, rachaduras, bolhas, furos), dados de linha de produção real, publicado em Scientific Data (Nature) || Enriquecimento (PP-19, 2026-09-17): O…
+13.400 imagens de defeitos reais de acabamento waterborne em produtos de madeira (arranhões, rachaduras, bolhas, furos), dados de linha de produção real, publicado em Scientific Data (Nature)
 
 ## A Dataset of Fatigue Properties for Welded Joints
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: CC BY 4.0 | Link: https://doi.org/10.6084/m9.figshare.29254265.v2
@@ -934,15 +934,15 @@ Workflows Jupyter para avaliação de qualidade de células cilíndricas de Li-i
 
 ## CoolProp Documentation
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://coolprop.org/
-Documentação e interface para propriedades termofísicas de fluidos. || Enriquecimento (PP-19, 2026-09-17): CoolProp: biblioteca/interface de cálculo de propriedades termofísicas de fluidos (não arquivo estático), uso programático…
+Documentação e interface para propriedades termofísicas de fluidos.
 
 ## CoolProp — GitHub
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: MIT | Link: https://github.com/CoolProp/CoolProp
-Banco de propriedades termofísicas e wrappers para várias linguagens; alternativa open-source ao REFPROP. || Enriquecimento (PP-19, 2026-09-17): CoolProp é uma biblioteca open-source para propriedades termofísicas e interfaces em várias…
+Banco de propriedades termofísicas e wrappers para várias linguagens; alternativa open-source ao REFPROP.
 
 ## Deep learning dataset for metal multiaxial fatigue life prediction
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: CC BY 4.0 | Link: https://archive.materialscloud.org/record/2395
-Conjunto de dados abrangente com 1195 pontos de dados experimentais de 40 materiais metálicos diferentes sob 48 caminhos de carregamento distintos. || Enriquecimento (PP-19, 2026-09-17): 1.195 pontos experimentais, 40 materiais metálicos…
+Conjunto de dados abrangente com 1195 pontos de dados experimentais de 40 materiais metálicos diferentes sob 48 caminhos de carregamento distintos.
 
 ## Digital Images of Defective and Good Condition Tyres
 Tema: Materiais, corrosão e termodinâmica | Tipo: Imagem | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/bn7ch8tvyp/1
@@ -950,11 +950,11 @@ Tema: Materiais, corrosão e termodinâmica | Tipo: Imagem | Licença: Acesso ab
 
 ## Fatigue Database of Additively Manufactured Alloys (2022)
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://figshare.com/articles/dataset/Fatigue_Database_of_Additively_Manufactured_Alloys/22337629
-Base de dados de propriedades de fadiga de ligas metálicas produzidas por manufatura aditiva (impressão 3D metálica) || Enriquecimento (PP-19, 2026-09-17): FatigueData-AM2022: S-N, ε-N, da/dN-ΔK de ligas AM; material/processo/condições de…
+Base de dados de propriedades de fadiga de ligas metálicas produzidas por manufatura aditiva (impressão 3D metálica)
 
 ## Formation Protocol & Electrolyte Composition Dataset
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://doi.org/10.5281/zenodo.15688067
-Dados de formação de SEI em células de três eletrodos com 4 eletrólitos || Enriquecimento (PP-19, 2026-09-17): Interação protocolo de formação × composição do eletrólito na formação da SEI em células Li-íon: crescimento SEI, cinética…
+Dados de formação de SEI em células de três eletrodos com 4 eletrólitos
 
 ## Froth Flotation Image Database
 Tema: Materiais, corrosão e termodinâmica | Tipo: Imagem | Licença: CC BY | Link: https://doi.org/10.6084/m9.figshare.21437292
@@ -962,7 +962,7 @@ Tema: Materiais, corrosão e termodinâmica | Tipo: Imagem | Licença: CC BY | L
 
 ## HTEM DB (NREL)
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://htem.nrel.gov/
-Propriedades de thin films | Óxidos, nitretos, sulfetos, intermetálicos | Composição, estrutura, óptica, elétrica || Enriquecimento (PP-19, 2026-09-17): HTEM DB (NREL): base experimental de materiais de alto rendimento, filtro por…
+Propriedades de thin films | Óxidos, nitretos, sulfetos, intermetálicos | Composição, estrutura, óptica, elétrica
 
 ## Metalurgica-data - Open Database
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://github.com/elqvixote/metalurgica-data
@@ -974,11 +974,11 @@ Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercia
 
 ## Na-ion High-throughput Manufacturing
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://zenodo.org/records/7981011
-Síntese, impressão de eletrodos, montagem robótica e ciclismo || Enriquecimento (PP-19, 2026-09-17): Baterias íon-sódio (síntese de alta vazão, impressão de eletrodos, montagem robótica). Na-upscaling.zip, 660MB; química óxido lamelar de…
+Síntese, impressão de eletrodos, montagem robótica e ciclismo
 
 ## NanoMine - Nanocomposites Data Resource
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://nanomine.org/
-Banco de dados de nanocompósitos e revestimentos | Nanocompósitos poliméricos, nanofillers | Propriedades mecânicas, térmicas, elétricas, morfologia, processamento || Enriquecimento (PP-19, 2026-09-17): NanoMine: dados de nanocompósitos…
+Banco de dados de nanocompósitos e revestimentos | Nanocompósitos poliméricos, nanofillers | Propriedades mecânicas, térmicas, elétricas, morfologia, processamento
 
 ## NASA Fatigue Crack Growth Dataset
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://ti.arc.nasa.gov/tech/dash/groups/pcoe/prognostic-data-repository/
@@ -986,7 +986,7 @@ Propagação de trincas por fadiga em alumínio | Espécimes de alumínio com se
 
 ## NIST Alloy Data
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://trc.nist.gov/metals_data/
-Propriedades de metais e ligas | Aços, alumínio, cobre, titânio, níquel | Resistência, dureza, ductilidade, fadiga || Enriquecimento (PP-19, 2026-09-17): NIST Alloy Data: dados termofísicos de sistemas metálicos uni/bi/ternários…
+Propriedades de metais e ligas | Aços, alumínio, cobre, titânio, níquel | Resistência, dureza, ductilidade, fadiga
 
 ## NIST Ceramics WebBook
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://srdata.nist.gov/CeramicDataPortal/
@@ -994,11 +994,11 @@ Propriedades de cerâmicas — NIST Ceramics WebBook (Structural Ceramics Databa
 
 ## NIST Chemistry WebBook — Thermophysical Properties
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://webbook.nist.gov/chemistry/fluid/
-Propriedades de fluidos: densidade, Cp, entalpia, energia interna, viscosidade, condutividade térmica, tensão superficial etc. || Enriquecimento (PP-19, 2026-09-17): NIST Chemistry WebBook SRD 69: propriedades termoquímicas/termofísicas…
+Propriedades de fluidos: densidade, Cp, entalpia, energia interna, viscosidade, condutividade térmica, tensão superficial etc.
 
 ## NIST Structural Ceramics Database (SCD)
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://srdata.nist.gov/CeramicDataPortal/scd
-Dados de cerâmicas estruturais publicados | Cerâmicas estruturais diversas | Propriedades mecânicas, térmicas, estruturais || Enriquecimento (PP-19, 2026-09-17): NIST Structural Ceramics DB integrado ao Ceramic Data Portal porta de entrada…
+Dados de cerâmicas estruturais publicados | Cerâmicas estruturais diversas | Propriedades mecânicas, térmicas, estruturais
 
 ## NIST ThermoML Archive
 Tema: Materiais, corrosão e termodinâmica | Tipo: Repositório agregador | Licença: Domínio público | Link: https://www.nist.gov/mml/acmd/trc/thermoml
@@ -1006,11 +1006,11 @@ Arquivo aberto em formato XML (padrão IUPAC) de dados termofísicos validados �
 
 ## OBELiX - Open solid Battery Electrolytes
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://github.com/leah-mungai/leah---OBELiX
-599 materiais de eletrólito sólido com condutividade iônica medida || Enriquecimento (PP-19, 2026-09-17): OBELiX: 599 eletrólitos sólidos, condutividade iônica experimental à temp. ambiente, composição, grupo espacial, parâmetros de rede…
+599 materiais de eletrólito sólido com condutividade iônica medida
 
 ## OpenPoly - Polymer Database
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: MIT | Link: https://github.com/WangGroupFDU/Openpoly_benchmark
-Propriedades de polímeros | Polímeros e elastômeros | Módulo elástico, resistência, temperatura de transição || Enriquecimento (PP-19, 2026-09-17): OpenPoly: benchmark de propriedades de polímero, 3.985 entradas, até 26 propriedades…
+Propriedades de polímeros | Polímeros e elastômeros | Módulo elástico, resistência, temperatura de transição
 
 ## Particle Dataset for Mineral Processing
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://rodare.hzdr.de
@@ -1026,7 +1026,7 @@ Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercia
 
 ## RadonPy - Polymer Property Simulation Library
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://github.com/RadonPy/RadonPy
-Biblioteca open-source para simulação de propriedades de polímeros | Polímeros diversos (input: unidade repetitiva em SMILES) | Condutividade térmica, índice de refração, densidade, capacidade calorífica, módulo elástico, Tg, etc. ||…
+Biblioteca open-source para simulação de propriedades de polímeros | Polímeros diversos (input: unidade repetitiva em SMILES) | Condutividade térmica, índice de refração, densidade, capacidade calorífica, módulo elástico, Tg, etc.
 
 ## Rubber Compounding Database
 Tema: Materiais, corrosão e termodinâmica | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://cstr.cn/16666.11.nbsdc.sLG8D72q
@@ -1038,7 +1038,7 @@ Protótipos laboratório: prensagem sinterização interface eletrólito sólido
 
 ## Solid-State Battery Cell Database (UMD)
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://drum.lib.umd.edu
-245 baterias de estado sólido com 167 variáveis estruturadas || Enriquecimento (PP-19, 2026-09-17): UMD Solid-State Battery Database: 245 registros de baterias de estado sólido, 167 variáveis, 40.000+ pontos de dados…
+245 baterias de estado sólido com 167 variáveis estruturadas
 
 ## Ti-6Al-4V L-PBF Process-Structure-Property Dataset (Penn State)
 Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://zenodo.org/records/6587905
@@ -1050,7 +1050,7 @@ Medições reais de energia elétrica em nível de ativo (43 ativos: prensas, co
 
 ## Carbon Monitor — Tsinghua / CEA
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://carbonmonitor.org
-Dataset diário near-real-time de emissões de CO2 por país e setor: 6 setores; desde 2019; 29 países || Enriquecimento (PP-19, 2026-09-17): Carbon Monitor: estimativas diárias de CO2 (combustíveis fósseis + cimento), 6 setores, desde…
+Dataset diário near-real-time de emissões de CO2 por país e setor: 6 setores; desde 2019; 29 países
 
 ## CETESB Repositório - Fatores de Emissão
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://repositorio.cetesb.sp.gov.br/
@@ -1058,43 +1058,43 @@ Fatores de emissão GEE e poluentes no contexto brasileiro
 
 ## China City-Level Building Carbon Emissions
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://doi.org/10.1038/s41597-024-02971-4
-Emissões de carbono de operações de edifícios em 321 cidades da China: 2015-2020; 3 tipos de edifícios, 3 categorias de energia, 6 categorias de uso final || Enriquecimento (PP-19, 2026-09-17): O dataset cobre emissões operacionais de…
+Emissões de carbono de operações de edifícios em 321 cidades da China: 2015-2020; 3 tipos de edifícios, 3 categorias de energia, 6 categorias de uso final
 
 ## Climate TRACE
 Tema: Meio ambiente e emissões | Tipo: Software/Ferramenta | Licença: CC BY | Link: https://climatetrace.org/data
-352M+ assets com emissões de GHG por setor, país e fonte individual; dados anuais 2015-2024 e mensais 2021-2024; API e download CSV || Enriquecimento (PP-19, 2026-09-17): A versão consultada descreve uma liberação de dezembro de 2023 com…
+352M+ assets com emissões de GHG por setor, país e fonte individual; dados anuais 2015-2024 e mensais 2021-2024; API e download CSV
 
 ## CO2 DataShare — SINTEF / NCCS
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Licença aberta | Link: https://co2datashare.org
-7+ datasets de referência de projetos CCS: Sleipner 4D Seismic, Johansen Formation, Smeaheia, Illinois Basin Decatur, Northern Lights, Svelvik Field Lab || Enriquecimento (PP-19, 2026-09-17): [Rodada 1] O CO2 DataShare reúne datasets de…
+7+ datasets de referência de projetos CCS: Sleipner 4D Seismic, Johansen Formation, Smeaheia, Illinois Basin Decatur, Northern Lights, Svelvik Field Lab
 
 ## Copernicus Climate Data Store (C3S)
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://cds.climate.copernicus.eu
-Dados climáticos (reanálises projeções CMIP) para impacto industrial || Enriquecimento (PP-19, 2026-09-17): Copernicus CDS: dados climáticos de múltiplas fontes (observações de superfície, satélite, reanálises globais/regionais como ERA5…
+Dados climáticos (reanálises projeções CMIP) para impacto industrial
 
 ## Dataset on the analytical co-hydropyrolysis of chilean oak and polyethylene under catalytic and non-catalytic conditions
 Tema: Meio ambiente e emissões | Tipo: Artigo/Metodologia | Licença: CC BY | Link: https://data.mendeley.com/datasets/6xb48vg9rb/3
-Dados de co-hidropirólise analítica (Py-GC-MS) de biomassa (carvalho chileno) com polietileno HDPE/LDPE, sob condições catalíticas e não-catalíticas arquivos brutos TurboMass + tabelas processadas + caracterização de catalisadores ||…
+Dados de co-hidropirólise analítica (Py-GC-MS) de biomassa (carvalho chileno) com polietileno HDPE/LDPE, sob condições catalíticas e não-catalíticas arquivos brutos TurboMass + tabelas processadas + caracterização de catalisadores
 
 ## EDGAR Global Emissions in Urban Areas
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Licença aberta | Link: https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/EDGAR/datasets/global_emissions_in_urban_areas/
-Emissões de CO2 e poluentes em áreas urbanas: time series por cidade; formato XLSX || Enriquecimento (PP-19, 2026-09-17): EDGAR emissões urbanas: v2021 e v2024 no diretório.
+Emissões de CO2 e poluentes em áreas urbanas: time series por cidade; formato XLSX
 
 ## EI-ME — Measurement-based Inventory of US Oil & Gas Methane Emissions (EDF)
 Tema: Meio ambiente e emissões | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://doi.org/10.5281/zenodo.10734300
-Inventário baseado em medições de emissões de metano do setor O&G dos EUA: 1.540 medições ground-based; 0.1°×0.1°; 15.7 Tg CH4/ano (2021) || Enriquecimento (PP-19, 2026-09-17): EI-ME: inventário de metano do setor óleo/gás EUA, 1.540…
+Inventário baseado em medições de emissões de metano do setor O&G dos EUA: 1.540 medições ground-based; 0.1°×0.1°; 15.7 Tg CH4/ano (2021)
 
 ## EMEP/EEA Air Pollutant Emission Inventory Guidebook 2023 + EFDB viewer
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.eea.europa.eu/en/analysis/publications/emep-eea-guidebook-2023
-Fatores de emissão de poluentes atmosféricos por setor (NFR), Tier 1/2, com eficiência de abatimento. || Enriquecimento (PP-19, 2026-09-17): O Guidebook EMEP/EEA 2023 fornece orientação técnica para inventários nacionais de poluentes…
+Fatores de emissão de poluentes atmosféricos por setor (NFR), Tier 1/2, com eficiência de abatimento.
 
 ## EMEP/EEA Emission Factor DataBase (EFDB) Viewer
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://efdb.apps.eea.europa.eu/
-Fatores de emissão de poluentes atmosféricos (NOx, SOx, COV, MP) || Enriquecimento (PP-19, 2026-09-17): EMEP/EEA EFDB Viewer: fatores de emissão selecionados + eficiências de abatimento do Guidebook 2023, filtro por código…
+Fatores de emissão de poluentes atmosféricos (NOx, SOx, COV, MP)
 
 ## EPA eGRID (Detailed Data)
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.epa.gov/egrid/detailed-data
-Base de dados regionalizada de fatores de emissão do grid elétrico dos EUA || Enriquecimento (PP-19, 2026-09-17): eGRID: dados detalhados do sistema elétrico EUA; edição eGRID2023 liberada jan/2025 c/ revisões posteriores; XLSX principal…
+Base de dados regionalizada de fatores de emissão do grid elétrico dos EUA
 
 ## EPA GHG Emission Factors Hub
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.epa.gov/climateleadership/ghg-emission-factors-hub
@@ -1102,19 +1102,19 @@ Hub consolidado de fatores de emissão EPA para escopos 1, 2 e 3
 
 ## EPA WebFIRE
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://cfpub.epa.gov/webfire/
-Banco de dados online de fatores de emissão para poluentes critério e HAP || Enriquecimento (PP-19, 2026-09-17): WebFIRE (EPA): fatores de emissão recomendados + dados individuais usados no desenvolvimento; poluentes critério e HAP de…
+Banco de dados online de fatores de emissão para poluentes critério e HAP
 
 ## IBAMA Guia RAPP 2025
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.gov.br/ibama/pt-br/servicos/arquivos/relatorios/atividades_poluidoras/2025/20250205_Guia_RAPP_2025.pdf
-Orientação de fatores de emissão para licenciamento federal || Enriquecimento (PP-19, 2026-09-17): Guia RAPP 2025 (IBAMA): orientação pra preenchimento do Relatório Anual de Atividades Potencialmente Poluidoras (TCFA); arquivo 5.291KB…
+Orientação de fatores de emissão para licenciamento federal
 
 ## IBAMA Manual PROCONVE/PROMOT
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.gov.br/ibama/pt-br/phocadownload/veiculosautomotores/manual_proconve-promot_portugues.pdf
-Fatores de emissão veicular (CO, HC, NOx, MP) || Enriquecimento (PP-19, 2026-09-17): Manual IBAMA PROCONVE/PROMOT: técnico, emissões de veículos/motores, marco regulatório brasileiro de fontes móveis. PDF ~9,7MB (9.718KB), atualizado…
+Fatores de emissão veicular (CO, HC, NOx, MP)
 
 ## IPCC 2006 Guidelines + 2019 Refinement + EFDB
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.ipcc-nggip.iges.or.jp/public/
-Planilhas de fatores de emissão de GEE por setor, Tier 1/2; banco de fatores pesquisável (EFDB). || Enriquecimento (PP-19, 2026-09-17): IPCC-TFI: porta de entrada pras Guidelines 2006 (5 volumes + corrigendas) + Refinement 2019 + recursos…
+Planilhas de fatores de emissão de GEE por setor, Tier 1/2; banco de fatores pesquisável (EFDB).
 
 ## IPCC 2006 Guidelines - Worksheets
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.ipcc-nggip.iges.or.jp/public/2006gl/vol5.html
@@ -1122,7 +1122,7 @@ Planilhas Excel com fatores de emissão GEE por setor
 
 ## IPCC 2006 Guidelines Vol 3 (IPPU)
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.ipcc-nggip.iges.or.jp/public/2006gl/vol3.html
-Diretrizes para emissões de processo industrial e uso de produtos (IPPU) || Enriquecimento (PP-19, 2026-09-17): IPCC Vol. 3 (IPPU): capítulos por indústria mineral, química, metais, produtos não-energéticos, eletrônica, substitutos…
+Diretrizes para emissões de processo industrial e uso de produtos (IPPU)
 
 ## IPCC 2019 Refinement - Worksheets
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.ipcc-nggip.iges.or.jp/public/2019rf/vol5.html
@@ -1130,47 +1130,47 @@ Refinamento 2019 com planilhas e modelos (ex. Waste Model)
 
 ## IPCC 2019 Refinement to 2006 Guidelines
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.ipcc-nggip.iges.or.jp/public/2019rf/index.html
-Atualização metodológica de 2019 para diretrizes IPCC de inventário de GEE || Enriquecimento (PP-19, 2026-09-17): Refinement 2019 complementa Guidelines 2006 (lacunas/ciência atualizada), mantém estrutura geral; capítulos refinados…
+Atualização metodológica de 2019 para diretrizes IPCC de inventário de GEE
 
 ## IPCC EFDB — Find EF
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.ipcc-nggip.iges.or.jp/EFDB/find_ef_main.php
-Pesquisa de fatores por categoria IPCC, gás, combustível e texto. || Enriquecimento (PP-19, 2026-09-17): IPCC Find EF: busca por critério (categoria-fonte/combustível/gás), texto livre, ou ID único útil pra localizar EF específico sem…
+Pesquisa de fatores por categoria IPCC, gás, combustível e texto.
 
 ## IPCC Emission Factor Database — Main
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://efdb.ipcc-nggip.iges.or.jp/EFDB/main.php
-Repositório pesquisável de fatores de emissão e parâmetros relacionados às diretrizes IPCC. || Enriquecimento (PP-19, 2026-09-17): EFDB principal: repositório pesquisável por gás/combustível/categoria IPCC/região/tipo de parâmetro/status.
+Repositório pesquisável de fatores de emissão e parâmetros relacionados às diretrizes IPCC.
 
 ## JRC-IDEES-2023 (Integrated Database of the European Energy System)
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: CC BY | Link: https://data.jrc.ec.europa.eu/dataset/1f0b480c-6d21-4d95-897d-20c7ca33df6f
-Base de dados integrada e desagregada do sistema energético europeu por setor (indústria, transporte, residencial, terciário) consumo, eficiência, tecnologias, séries históricas || Enriquecimento (PP-19, 2026-09-17): [Rodada 1] O…
+Base de dados integrada e desagregada do sistema energético europeu por setor (indústria, transporte, residencial, terciário) consumo, eficiência, tecnologias, séries históricas
 
 ## MCTI SIRENE - Fatores de Emissão Brasil
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/dados-e-ferramentas/fatores-de-emissao
-Fatores oficiais brasileiros de CO2 para inventários corporativos e grid elétrico (SIN) || Enriquecimento (PP-19, 2026-09-17): SIRENE/MCTI: fatores médios de CO2 da geração elétrica do SIN pra inventários corporativos + fatores de margem…
+Fatores oficiais brasileiros de CO2 para inventários corporativos e grid elétrico (SIN)
 
 ## ODIAC — Open-Data Inventory for Anthropogenic CO2 (NIES/Japan)
 Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: CC BY | Link: https://db.cger.nies.go.jp/dataset/ODIAC/
-Dataset global de emissões de CO2 de combustíveis fósseis em alta resolução espacial: 1 km × 1 km, mensal, 2000-2023 || Enriquecimento (PP-19, 2026-09-17): ODIAC: CO2 fóssil de alta resolução espacial, grade 1km×1km, combina iluminação…
+Dataset global de emissões de CO2 de combustíveis fósseis em alta resolução espacial: 1 km × 1 km, mensal, 2000-2023
 
 ## UK Government Conversion Factors Collection
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Dados abertos governamentais | Link: https://www.gov.uk/government/collections/government-conversion-factors-for-company-reporting
-Coleção histórica de fatores de conversão para reporting de GHG, com vários anos. || Enriquecimento (PP-19, 2026-09-17): UK Government Conversion Factors: séries anuais pra cálculo/reporte de GEE (Scope 1/2/3) a partir de dado de…
+Coleção histórica de fatores de conversão para reporting de GHG, com vários anos.
 
 ## UK Government GHG Conversion Factors 2026
 Tema: Meio ambiente e emissões | Tipo: Artigo/Metodologia | Licença: Dados abertos governamentais | Link: https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026
-Fatores 2026 para cálculo de emissões de GHG, com arquivos Excel, metodologia e mudanças. || Enriquecimento (PP-19, 2026-09-17): UK GHG Conversion Factors 2026: planilha completa ~2,01MB, versão flat-file ~503KB, metodologia PDF 152p…
+Fatores 2026 para cálculo de emissões de GHG, com arquivos Excel, metodologia e mudanças.
 
 ## UK-DALE Dataset
 Tema: Meio ambiente e emissões | Tipo: Artigo/Metodologia | Licença: CC BY | Link: https://jack-kelly.com/data/
-Desagregação de consumo energético residencial (referência do setor, releases via UKERC EDC) || Enriquecimento (PP-19, 2026-09-17): UK-DALE fornece potência elétrica da casa inteira e de aparelhos em cinco residências, com amostragem a…
+Desagregação de consumo energético residencial (referência do setor, releases via UKERC EDC)
 
 ## US EPA AP-42 Archive
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.epa.gov/air-emissions-factors-and-quantification/older-editions-ap-42-compilation-air-emission-factors
-Arquivos históricos de fatores de emissão, incluindo PDFs de edições antigas. || Enriquecimento (PP-19, 2026-09-17): AP-42 histórico: edições antigas (desde 1968) da Compilation, finalidade histórica, não mais atualizado, PDFs…
+Arquivos históricos de fatores de emissão, incluindo PDFs de edições antigas.
 
 ## US EPA AP-42 — Current
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.epa.gov/air-emissions-factors-and-quantification/ap-42-compilation-air-emission-factors
-Fatores de emissão e informação de processo para mais de 200 categorias de fontes estacionárias. || Enriquecimento (PP-19, 2026-09-17): AP-42 é a compilação da EPA para fatores de emissão de fontes estacionárias, publicada desde 1972 e…
+Fatores de emissão e informação de processo para mais de 200 categorias de fontes estacionárias.
 
 ## US EPA AP-42 — Previous Versions
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.epa.gov/air-emissions-factors-and-quantification/previous-ap-42-versions-supplements-and-updates
@@ -1178,7 +1178,7 @@ Versões históricas e suplementos de AP-42.
 
 ## US EPA Locating and Estimating Documents
 Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.epa.gov/air-emissions-factors-and-quantification/locating-and-estimating-le-documents
-Relatórios por substância com caracterização de fontes e fatores de emissão. || Enriquecimento (PP-19, 2026-09-17): EPA Locating and Estimating: relatórios técnicos por substância (arsênio, benzeno, cádmio, cromo, mercúrio, níquel, chumbo…
+Relatórios por substância com caracterização de fontes e fatores de emissão.
 
 ## ESCO
 Tema: Mercado de trabalho | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://esco.ec.europa.eu
@@ -1186,7 +1186,7 @@ Classificação europeia de competências com ~1200+ conceitos digitais
 
 ## IBGE CONCLA - Estrutura CBO
 Tema: Mercado de trabalho | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://concla.ibge.gov.br/classificacoes/por-tema/ocupacao/classificacao-brasileira-de-ocupacoes.html
-Estrutura hierarquizada da CBO mantida pelo IBGE para padronização estatística || Enriquecimento (PP-19, 2026-09-17): [Rodada 1] A CBO, organizada pelo IBGE/CONCLA, fornece a estrutura classificatória das ocupações brasileiras para…
+Estrutura hierarquizada da CBO mantida pelo IBGE para padronização estatística
 
 ## IBGE PNAD Contínua (Microdados)
 Tema: Mercado de trabalho | Tipo: Catálogo/Datasheet comercial | Licença: Licença aberta | Link: https://www.ibge.gov.br/estatisticas/sociais/trabalho/2511-np-pnad-continua
@@ -1206,7 +1206,7 @@ Microdados não identificados da RAIS, CAGED Estatístico e Novo CAGED em TXT.
 
 ## MTE — Painel Rede de Observatórios do Trabalho
 Tema: Mercado de trabalho | Tipo: Catálogo/Datasheet comercial | Licença: Aberta com restrição (não comercial ou sem derivações) | Link: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/painel-de-indicadores-da-rede-de-observatorios-do-trabalho
-Painel com dados RAIS, CAGED e PNAD Contínua, filtros por território e setores. || Enriquecimento (PP-19, 2026-09-17): [Rodada 1] O Painel da Rede de Observatórios do Trabalho consolida dados da PNAD Contínua, RAIS e CAGED e permite…
+Painel com dados RAIS, CAGED e PNAD Contínua, filtros por território e setores.
 
 ## MTE — PDET
 Tema: Mercado de trabalho | Tipo: Catálogo/Datasheet comercial | Licença: Aberta com restrição (não comercial ou sem derivações) | Link: https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho
@@ -1222,35 +1222,35 @@ Página histórica com apresentação, tabelas, painel e microdados RAIS 2020.
 
 ## MTE — RAIS 2025
 Tema: Mercado de trabalho | Tipo: Catálogo/Datasheet comercial | Licença: Aberta com restrição (não comercial ou sem derivações) | Link: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/rais/rais-2025/rais-2025
-Apresentação, tabelas, painel, nota técnica e microdados da RAIS 2025. || Enriquecimento (PP-19, 2026-09-17): [Rodada 1] A página oficial RAIS 2025 disponibiliza apresentação, nota técnica, tabelas XLSX, painéis/imagens, sumário executivo…
+Apresentação, tabelas, painel, nota técnica e microdados da RAIS 2025.
 
 ## OBMigra — Bases harmonizadas RAIS/CTPS/CAGED
 Tema: Mercado de trabalho | Tipo: Catálogo/Datasheet comercial | Licença: Aberta com restrição (não comercial ou sem derivações) | Link: https://portaldeimigracao.mj.gov.br/pt/publicacoes-obmigra/grupos-de-pesquisa/nacional/grupo-pesquisa-minas-gerais/2-sem-categoria/401201-base-de-dados-harmonizadas-ctps-rais-caged1
-Bases harmonizadas de movimentação RAIS/CTPS/CAGED, com arquivos por ano. || Enriquecimento (PP-19, 2026-09-17): [Rodada 1] As bases harmonizadas do OBMigra integram informações de CTPS, RAIS e CAGED para análise da movimentação laboral…
+Bases harmonizadas de movimentação RAIS/CTPS/CAGED, com arquivos por ano.
 
 ## RAIS - Programa de Disseminação
 Tema: Mercado de trabalho | Tipo: Catálogo/Datasheet comercial | Licença: Aberta com restrição (não comercial ou sem derivações) | Link: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-do-trabalho/rais
-Base de dados anual com informações detalhadas sobre vínculos empregatícios || Enriquecimento (PP-19, 2026-09-17): [Rodada 1] O PDET/RAIS é o programa do MTE para disseminação dos registros administrativos RAIS e CAGED, oferecendo…
+Base de dados anual com informações detalhadas sobre vínculos empregatícios
 
 ## Synthetic ESCO Skill Sentences
 Tema: Mercado de trabalho | Tipo: Dataset sintético/simulado | Licença: Acesso aberto, licença não informada | Link: https://huggingface.co
-138260 pares (frase habilidade) para 99.5% das habilidades ESCO || Enriquecimento (PP-19, 2026-09-17): [Rodada 1] O Synthetic-ESCO-skill-sentences contém 138.260 pares (sentence, skill), com 10 frases de anúncio de emprego geradas…
+138260 pares (frase habilidade) para 99.5% das habilidades ESCO
 
 ## ABNT Consulta Nacional
 Tema: Normas e padrões | Tipo: Norma/Padrão técnico | Licença: Acesso aberto, licença não informada | Link: https://www.abntonline.com.br/consultanacional/
-Projetos de normas em fase de consulta pública (leitura + envio de comentários) || Enriquecimento (PP-19, 2026-09-17): A Consulta Nacional da ABNT permite visualizar e apresentar sugestões sobre Projetos de Norma da ABNT e do Mercosul em…
+Projetos de normas em fase de consulta pública (leitura + envio de comentários)
 
 ## ISO Open Data (Metadata)
 Tema: Normas e padrões | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://www.iso.org/open-data.html
-Metadados machine-readable do ecossistema de standards ISO | Todos os deliverables ISO, technical committees, ICS | ISO deliverables metadata, TCs metadata, International Classification for Standards (ICS) || Enriquecimento (PP-19…
+Metadados machine-readable do ecossistema de standards ISO | Todos os deliverables ISO, technical committees, ICS | ISO deliverables metadata, TCs metadata, International Classification for Standards (ICS)
 
 ## Normas Regulamentadoras (NR) - gov.br
 Tema: Normas e padrões | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/normas-regulamentadoras-nrs
-Textos completos das NRs do Ministério do Trabalho e Emprego || Enriquecimento (PP-19, 2026-09-17): A página oficial do MTE reúne as Normas Regulamentadoras e separa textos vigentes e anteriores, com informações sobre obrigações e…
+Textos completos das NRs do Ministério do Trabalho e Emprego
 
 ## Normas Regulamentadoras (NR) — Catálogo Oficial MTE
 Tema: Normas e padrões | Tipo: Norma/Padrão técnico | Licença: Aberta com restrição (não comercial ou sem derivações) | Link: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/ctpp-nrs/normas-regulamentadoras-nrs
-Texto integral de todas as NRs vigentes (NR-1 a NR-38), com status vigente/revogada e links individuais. || Enriquecimento (PP-19, 2026-09-17): O catálogo oficial do MTE reúne as Normas Regulamentadoras de segurança e saúde no trabalho…
+Texto integral de todas as NRs vigentes (NR-1 a NR-38), com status vigente/revogada e links individuais.
 
 ## ACS-based CO2-to-Olefin Production Model (329 kt/y Ethylene via redução eletroquímica de CO2)
 Tema: Química e materiais | Tipo: Dataset sintético/simulado | Licença: CC BY | Link: https://zenodo.org/records/14894342
@@ -1422,7 +1422,7 @@ Dataset global com 342 instalações petroquímicas produtoras de etileno, inclu
 
 ## Gold-DIGR Reaction DB
 Tema: Química e materiais | Tipo: Artigo/Metodologia | Licença: CC BY | Link: https://huggingface.co/datasets/JawLeighy/GoldDIGR-calculation-intermediates
-intermediarios calculados computacionalmente de reacoes de catalise por ouro (gold-catalyzed); dataset pequeno/nicho no Hugging Face conteudo especifico nao caracterizado individualmente nesta rodada, ver PP-27 continuacao
+intermediarios calculados computacionalmente de reacoes de catalise por ouro (gold-catalyzed); dataset pequeno/nicho no Hugging Face conteudo especifico nao caracterizado individualmente
 
 ## IDAES-PSE
 Tema: Química e materiais | Tipo: Software/Framework | Licença: Licença aberta | Link: https://github.com/idaes/idaes-pse
@@ -1690,15 +1690,15 @@ Tema: Química e materiais | Tipo: Artigo/Metodologia | Licença: CC BY | Link: 
 
 ## ARIA Inventory (BARPI - França)
 Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.aria.developpement-durable.gouv.fr/the-barpi/the-aria-database/?lang=en
-Inventário com +46.000 acidentes industriais (causas/consequências) || Enriquecimento (PP-19, 2026-09-17): A base ARIA/BARPI reúne acidentes e incidentes tecnológicos que causaram ou poderiam ter causado danos à saúde, segurança pública ou…
+Inventário com +46.000 acidentes industriais (causas/consequências)
 
 ## ARIA — BARPI (França)
 Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.aria.developpement-durable.gouv.fr/
-60.000+ acidentes/incidentes na França e exterior; inventários anuais, análises de causa, retorno de experiência. || Enriquecimento (PP-19, 2026-09-17): ARIA/BARPI é uma base viva de retorno de experiência sobre acidentes tecnológicos; o…
+60.000+ acidentes/incidentes na França e exterior; inventários anuais, análises de causa, retorno de experiência.
 
 ## BSEE District Investigation Reports
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.bsee.gov/what-we-do/incident-investigations/offshore-incident-investigations/district-investigation-reports
-Relatórios públicos de investigação de incidentes offshore, com achados, causas e recomendações. || Enriquecimento (PP-19, 2026-09-17): CORRIGIDO EM 16/09/2026: o texto anterior deste campo descrevia a base alemã ZEMA (erro de cópia entre…
+Relatórios públicos de investigação de incidentes offshore, com achados, causas e recomendações.
 
 ## BÔNUS: HSE HSG143 - Safe Chemical Reaction.
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.hse.gov.uk/pubns/books/hsg143.htm
@@ -1714,15 +1714,15 @@ Repositório de investigações concluídas e relatórios finais.
 
 ## CSB Documents
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.csb.gov/documents/?F_All=y
-Índice de relatórios finais, atualizações, anexos e documentos técnicos das investigações. || Enriquecimento (PP-19, 2026-09-17): O repositório CSB Documents é um índice pesquisável de relatórios e documentos das investigações do U.S.…
+Índice de relatórios finais, atualizações, anexos e documentos técnicos das investigações.
 
 ## CSB Investigation Details
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.csb.gov/investigation-details/
-Estrutura de detalhes de acidentes, relatórios finais, recomendações e documentos relacionados. || Enriquecimento (PP-19, 2026-09-17): CSB Investigation Details é a camada detalhada de cada investigação, reunindo descrição do acidente…
+Estrutura de detalhes de acidentes, relatórios finais, recomendações e documentos relacionados.
 
 ## CSB Investigations
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.csb.gov/investigations/
-Índice pesquisável de investigações de acidentes químicos/processuais, atuais e concluídas. || Enriquecimento (PP-19, 2026-09-17): CSB Investigations organiza as investigações de acidentes químicos/processuais por casos individuais, com…
+Índice pesquisável de investigações de acidentes químicos/processuais, atuais e concluídas.
 
 ## CSB News / Investigation Reports
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.csb.gov/news/
@@ -1730,15 +1730,15 @@ Comunicados sobre abertura e publicação de resultados de investigações.
 
 ## Dutch Safety Board
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.onderzoeksraad.nl/en/
-Investigações do Conselho de Segurança Holandês sobre desastres e acidentes, incluindo industriais || Enriquecimento (PP-19, 2026-09-17): O Dutch Safety Board (Onderzoeksraad voor Veiligheid) publica investigações independentes sobre…
+Investigações do Conselho de Segurança Holandês sobre desastres e acidentes, incluindo industriais
 
 ## eMARS / Seveso Accidents — domínio novo pós-migração 2026
 Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://industry.eea.europa.eu/seveso/accidents
-Acidentes maiores e near-misses (Diretiva Seveso); relatórios, lições aprendidas, dados UE. || Enriquecimento (PP-19, 2026-09-17): O eMARS foi migrado para a infraestrutura da EEA em 1º de janeiro de 2026 e reúne acidentes maiores e…
+Acidentes maiores e near-misses (Diretiva Seveso); relatórios, lições aprendidas, dados UE.
 
 ## eNATECH (JRC)
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://enatech.jrc.ec.europa.eu/
-Base de dados da Comissão Europeia para acidentes Natech (perigos naturais em instalações industriais) || Enriquecimento (PP-19, 2026-09-17): eNATECH registra acidentes Natech eventos em instalações industriais desencadeados por perigos…
+Base de dados da Comissão Europeia para acidentes Natech (perigos naturais em instalações industriais)
 
 ## EPA Risk Management Plan (RMP) Public Data
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://www.epa.gov/rmp/rmp-public-data-tool
@@ -1754,15 +1754,15 @@ Dados de simulação para descomissionamento de instalações nucleares costeira
 
 ## EU eMARS Accident Search
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Domínio público | Link: https://emars.jrc.ec.europa.eu/en/emars/accident/search
-Pesquisa filtrável de acidentes por data, indústria, evento, equipamento, causas e consequências. || Enriquecimento (PP-19, 2026-09-17): eMARS oferece pesquisa estruturada de relatórios de acidentes por data, ID, tipo de evento, setor…
+Pesquisa filtrável de acidentes por data, indústria, evento, equipamento, causas e consequências.
 
 ## HAZOP Guidewords Reference 2026 — IEC 61882 with Node Examples
 Tema: Segurança e acidentes | Tipo: Norma/Padrão técnico | Licença: CC BY | Link: https://huggingface.co/datasets/SmartQHSE/hazop-guidewords-reference-2026
-CSV com 21 registros de guidewords HAZOP, parâmetros, desvios, causas, consequências e salvaguardas (7 guidewords x parâmetros, ~20 exemplos de processo, conforme IEC 61882:2016 e guidance CCPS) || Enriquecimento (PP-19, 2026-09-17): O…
+CSV com 21 registros de guidewords HAZOP, parâmetros, desvios, causas, consequências e salvaguardas (7 guidewords x parâmetros, ~20 exemplos de processo, conforme IEC 61882:2016 e guidance CCPS)
 
 ## Japanese Failure Knowledge Database (mantenedora corrigida)
 Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: http://www.sozogaku.com/fkd/en/
-Base de dados de falhas em equipamentos e acidentes industriais, com estudos de caso detalhados. || Enriquecimento (PP-19, 2026-09-17): A operação da Japanese Failure Knowledge Database foi transferida para a Failure Knowledge Society. A…
+Base de dados de falhas em equipamentos e acidentes industriais, com estudos de caso detalhados.
 
 ## NIOSH HHE Lead Measurement Database
 Tema: Segurança e acidentes | Tipo: Dataset operacional (dados reais) | Licença: Domínio público | Link: https://stacks.cdc.gov/view/cdc/248280
@@ -1782,15 +1782,15 @@ Resumos de investigações de acidentes e falhas de PSM
 
 ## RADAI - Radiation Detection Dataset
 Tema: Segurança e acidentes | Tipo: Dataset sintético/simulado | Licença: Acesso aberto, licença não informada | Link: https://bdc.lbl.gov/wiki/public/radai-interactive-datasets/
-Dataset sintético em larga escala para detecção de anomalias radioativas || Enriquecimento 2ª rodada (PP-19, 2026-09-18): RADAI (Radiological Anomaly Detection and Identification) é um dataset sintético de grande escala, produzido por…
+Dataset sintético em larga escala para detecção de anomalias radioativas
 
 ## SmartQHSE Major Process Safety Incidents Database (Zenodo)
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://zenodo.org/records/20010231
-Compilação de 15 incidentes catastróficos (1984-2022) com causas raiz de CSB/HSE/BSEE/EPA || Enriquecimento (PP-19, 2026-09-17): O registro SmartQHSE Major Process Safety Incidents Database corresponde a uma compilação pequena e…
+Compilação de 15 incidentes catastróficos (1984-2022) com causas raiz de CSB/HSE/BSEE/EPA
 
 ## UK HSE COMAH Reports
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://www.hse.gov.uk/comah/investigation-reports.htm
-Relatórios de investigação de acidentes em estabelecimentos COMAH (Controle de Acidentes Graves) || Enriquecimento (PP-19, 2026-09-17): Os relatórios COMAH do HSE documentam investigações realizadas pela autoridade competente após…
+Relatórios de investigação de acidentes em estabelecimentos COMAH (Controle de Acidentes Graves)
 
 ## UK HSE Safety Bulletins
 Tema: Segurança e acidentes | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://www.hse.gov.uk/safetybulletins/
@@ -1798,7 +1798,7 @@ Comunicados de segurança sobre falhas graves que exigem ação corretiva imedia
 
 ## ZEMA — Zentrale Melde- und Auswertestelle für Störfälle (Alemanha)
 Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.umweltbundesamt.de/themen/wirtschaft-konsum/anlagensicherheit/zentrale-melde-auswertestelle-fuer-stoerfaelle
-Base alemã de acidentes industriais, equivalente ao eMARS; relatórios anuais. || Enriquecimento 2ª rodada (PP-19, 2026-09-18): ZEMA (Zentrale Melde- und Auswertestelle für Störfälle und Störungen in verfahrenstechnischen Anlagen) foi…
+Base alemã de acidentes industriais, equivalente ao eMARS; relatórios anuais.
 
 ## Open Catalyst 2025 (OC25) — Meta FAIR
 Tema: Química e materiais | Tipo: Artigo/Metodologia | Licença: Licença própria (FAIR Materials), com restrições | Link: https://huggingface.co/facebook/OC25
