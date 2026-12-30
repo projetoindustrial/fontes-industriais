@@ -1,6 +1,6 @@
 # Fontes de dados industriais
 
-> 446 fontes de dados abertas em 14 temas; licença aberta identificada em 287, acesso aberto com licença não informada em 142, com restrição em 17.
+> 555 fontes de dados abertas em 14 temas; licença aberta identificada em 334, acesso aberto com licença não informada em 202, com restrição em 19.
 
 ## Páginas
 - [Temas](https://projetoindustrial.github.io/fontes-industriais/temas/)
@@ -1799,3 +1799,439 @@ Comunicados de segurança sobre falhas graves que exigem ação corretiva imedia
 ## ZEMA — Zentrale Melde- und Auswertestelle für Störfälle (Alemanha)
 Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.umweltbundesamt.de/themen/wirtschaft-konsum/anlagensicherheit/zentrale-melde-auswertestelle-fuer-stoerfaelle
 Base alemã de acidentes industriais, equivalente ao eMARS; relatórios anuais. || Enriquecimento 2ª rodada (PP-19, 2026-09-18): ZEMA (Zentrale Melde- und Auswertestelle für Störfälle und Störungen in verfahrenstechnischen Anlagen) foi…
+
+## Open Catalyst 2025 (OC25) — Meta FAIR
+Tema: Química e materiais | Tipo: Artigo/Metodologia | Licença: Licença própria (FAIR Materials), com restrições | Link: https://huggingface.co/facebook/OC25
+7,8M cálculos DFT de interfaces sólido-líquido (eletrocatálise, solvatação, íons), estendendo OC20/OC22
+
+## heid-lab/reaction_database
+Tema: Química e materiais | Tipo: Dataset operacional (dados reais) | Licença: MIT (repositório; pode não cobrir os dados) | Link: https://github.com/heid-lab/reaction_database
+repositorio-ponte que linka 3 datasets de barreira de ativacao com proveniencia propria: RDB7 (MIT/Green, entalpias e barreiras de reacoes organicas ate 7 atomos pesados, no Zenodo), RGD1 (Purdue, rede de reacoes gerada graficamente com en…
+
+## Mechanical-MNIST
+Tema: Química e materiais | Tipo: Dataset sintético/simulado | Licença: CC BY-SA | Link: https://github.com/elejeune11/Mechanical-MNIST
+Mechanical-MNIST is a benchmark dataset for mechanical meta-models
+
+## SynRXN — Uni Leipzig + TU Dresden
+Tema: Química e materiais | Tipo: Dataset operacional (dados reais) | Licença: CC BY 4.0 (dados, maioria); MIT (código) | Link: https://github.com/TieuLongPhan/SynRXN
+Benchmark unificado de 5 tarefas de planejamento de síntese computacional: 2,5M+ registros de reações; 33 sub-datasets
+
+## DRM Dataset — CADS Platform (JAIST)
+Tema: Química e materiais | Tipo: Base científica (química/materiais) | Licença: Acesso aberto, licença não informada | Link: https://cads.eng.hokudai.ac.jp/
+Dataset de 256 catalisadores multi-elemento para dry reforming of methane (DRM): composições, conversões CH4/CO2, yields H2/CO; dados de HTE
+
+## Synthetic Kinetic Data for Hydrocracking — Mendeley Data
+Tema: Química e materiais | Tipo: Dataset sintético/simulado | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/z6rxgfkxdj/1
+Dados cinéticos sintéticos para modelagem de hidrocraqueamento usando Neural ODEs; perfis de concentração, constantes de taxa, propriedades da carga
+
+## VQM24
+Tema: Química e materiais | Tipo: Artigo/Metodologia | Licença: CC BY | Link: https://zenodo.org/records/15442257
+moleculas pequenas com propriedades quanticas (energia, geometria, frequencias) calculadas ab initio
+
+## Bentonite Antibiotics Adsorption Dataset — WMCU / SUTS
+Tema: Química e materiais | Tipo: Base científica (química/materiais) | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/nzdb7gftph/2
+Dados experimentais de adsorção de amoxicilina, ampicilina e doripenem em bentonita: isotermas de adsorção, 30-50°C, UV-Vis
+
+## PROV-O
+Tema: Química e materiais | Tipo: Norma/Padrão técnico | Licença: W3C (permissiva) | Link: https://www.w3.org/TR/prov-o/
+ontologia padrao do W3C para representar proveniencia de dados — quem gerou, quando, a partir de que fontes/atividades
+
+## Oscillatory Trickle-Bed Reactor Dataset — LOHC Hydrogenation
+Tema: Química e materiais | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://zenodo.org/records/19662049
+Dados experimentais de reator trickle-bed com movimento oscilatório: hidrogenação de LOHC (liquid organic hydrogen carriers), 14× mais rápido, 25% mais eficiente
+
+## JARVIS Materials Design – Tools, Notebooks — NIST
+Tema: Química e materiais | Tipo: Base científica (química/materiais) | Licença: Licença NIST | Link: https://github.com/JARVIS-Materials-Design/jarvis-tools-notebooks
+Notebooks e ferramentas de ciência de materiais computacional do projeto JARVIS (NIST)
+
+## Ammonia Process LCA Dataset — Trinidad & Tobago
+Tema: Química e materiais | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/7krrvxtsmm/2
+Inventários de ciclo de vida de processo de amônia: 4 cenários operacionais, fluxos de massa/energia do Aspen Plus validados contra dados reais de planta (Point Lisas, Trinidad)
+
+## Injection & Blow Molding Dataset — Mendeley Data
+Tema: Química e materiais | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/gtnb4j7bfx
+Dados de produção industrial de injeção e sopro de plásticos: 30+ variáveis (dados temporais, parâmetros de máquina, consumo de material, performance do produto); peso unitário, quantidade de defeitos, tempos de ciclo/resfriamento
+
+## Matbench — LBNL / Materials Project
+Tema: Química e materiais | Tipo: Artigo/Metodologia | Licença: Acesso aberto, licença não informada | Link: https://arxiv.org/abs/2008.00707
+13 tarefas de benchmark para predição de propriedades de materiais inorgânicos: ópticas, térmicas, eletrônicas, termodinâmicas, tensão, elásticas; 312 a 132K amostras
+
+## NISTADS — NIST/ARPA-E Adsorption Dataset Composer
+Tema: Química e materiais | Tipo: Software/Ferramenta | Licença: Domínio público | Link: https://github.com/CTCycle/NISTADS-Adsorption-Dataset-Composer
+Compositor de dataset de isotermas de adsorção do NIST/ARPA-E: API para coleta de dados, pré-processamento, enriquecimento com propriedades moleculares
+
+## MSR-ACC/TAE25
+Tema: Química e materiais | Tipo: Dataset operacional (dados reais) | Licença: CDLA Permissive 2.0 | Link: https://zenodo.org/records/17629321
+73k accurate total atomization energies (TAE) of small molecules with up to 5 non-hydrogen elements up to argon, excluding only rare-gas atoms.
+
+## Materials Data Facility (MDF) — Kononov et al., TDDFT graphene simulation dataset (entidade corrigida: MDF é projeto-piloto financiado pelo NIST, hospedado no Argonne/ALCF — não é "CHiMAD", que é um centro distinto sediado na Northwestern)
+Tema: Química e materiais | Tipo: Catálogo/Datasheet comercial | Licença: CC BY | Link: https://materialsdatafacility.org
+simulacao computacional TDDFT de grafeno (dinamica de resposta eletronica), dataset hospedado no Materials Data Facility (MDF), projeto-piloto financiado pelo NIST no Argonne/ALCF
+
+## Global Crop-Specific Fertilization Dataset 1961-2020 (Nature Sci Data 2024)
+Tema: Química e materiais | Tipo: Artigo/Metodologia | Licença: Acesso aberto, licença não informada | Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC10495426/
+Dataset global em grade (gridded) de taxas de aplicação de N/P2O5/K2O por cultura, 1961-2020 (também citado via PMC pela LLM C, mesmo artigo)
+
+## Process Data set: Ethylene, production mix, at plant — PlasticsEurope
+Tema: Química e materiais | Tipo: Base científica (química/materiais) | Licença: Acesso aberto, licença não informada | Link: https://plasticseurope.lca-data.com/datasetdetail/process.xhtml?uuid=b748263b-2419-415b-98a1-cd78f7e6fc77&version=00.00.001
+Eco-profile (ICV) para etileno/propeno/butadieno/BTX/óxido de etileno/glicóis, validado em 50 plantas europeias (~92% da produção europeia), referência 2009
+
+## bagfilter_dataset
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://github.com/GeorgeSantos1/bag-filter-reliability
+Filtros - dados de operação e manutenção | Filtros industriais | Pressão diferencial, vazão, eficiência
+
+## K-Pipelines Synthetic Corrosion Dataset
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://github.com/leoxthomas/K-Pipelines
+Dados de corrosão em tubulações | Tubulações e equipamentos | Taxa de corrosão, mecanismo, ambiente
+
+## Dataset of Condenser Normal Operating Zone Design
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://ieee-dataport.org/documents/dataset-condenser-normal-operating-zone-design
+Condensadores - dados de operação | Condensadores | Temperatura, pressão, vazão, eficiência
+
+## Brushless DC Motor Sound Dataset for PdM
+Tema: Equipamentos e datasheets | Tipo: Áudio | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/j4yr5fmhv4/1
+Áudio de motores BLDC para manutenção preditiva | 4 motores A2212 BLDC + ESC 30A + bateria LiPo 11.1V | Áudio (16 kHz, 10s por arquivo), velocidade controlada por ESP32
+
+## MIMII Dataset
+Tema: Equipamentos e datasheets | Tipo: Áudio | Licença: CC BY-SA | Link: https://zenodo.org/records/3384388
+Detecção de anomalias por áudio | Bombas, válvulas, fans, slide rails | Áudio, espectrogramas
+
+## Combined Cycle Power Plant Data Set
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://archive.ics.uci.edu/dataset/294/combined+cycle+power+plant
+Dados de turbinas a gás e a vapor | Turbinas | Temperatura, pressão, rotação, vibração, eficiência
+
+## Pitting Corrosion of Underground Pipelines Dataset
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://github.com/HMesghali/Predictive-Deep-Learning-for-Pitting-Corrosion
+Tubulações - corrosão, erosão, vazamentos | Tubulações | Espessura, corrosão, pressão, temperatura, fluido
+
+## Gas Processing Industrial Dataset (IEEE DataPort)
+Tema: Equipamentos e datasheets | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://ieee-dataport.org/documents/gas-processing-dataset
+Parâmetros operacionais de instalação de processamento de gás | HP Separator, JTV, LP Separator, Gas-to-Gas Exchanger, Chiller, LT Separator, Stabilizer Tower/Reboiler, Crude/Condensate Cooling | Pressão, temperatura, vazão, nível de conde…
+
+## Edge-AI Sensor Dataset for Smart Manufacturing
+Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://ieee-dataport.org/documents/edge-ai-sensor-dataset-real-time-fault-prediction-smart-manufacturing
+Datasets de pressão | Múltiplos equipamentos | Pressão, pressão diferencial
+
+## One Year Industrial Component Degradation (Cutting Blade / Vega Shrink-wrapper)
+Tema: Confiabilidade e manutenção | Tipo: Dataset operacional (dados reais) | Licença: CC BY-SA | Link: https://www.kaggle.com/datasets/inIT-OWL/one-year-industrial-component-degradation
+Um ano de dados de degradação de componente industrial real (lâmina de corte de uma embaladora shrink-wrap Vega) — sensores de vibração/corrente ao longo de ciclo completo de vida útil
+
+## Industrial Sensor Time-Series with Operational Event Labels
+Tema: Confiabilidade e manutenção | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://ieee-dataport.org/documents/industrial-sensor-time-series-operational-event-labels-digital-twin-research
+Séries temporais multivariadas de sensores industriais | Sistema industrial genérico | Temperatura, vibração, pressão, horas operacionais, índice de eficiência, estado do sistema, performance score
+
+## NoBOOM — Chemical Process Datasets for Industrial Anomaly Detection
+Tema: Confiabilidade e manutenção | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://www.kaggle.com/datasets/faebs94/noboom-anomaly-detection-in-chemical-processes
+Primeira coleção de datasets de anomaly detection em dados reais de processo químico: dados rotulados de um processo em operação real na BASF SE + vários processos químicos em plantas laboratoriais/piloto, com informação detalhada de confi…
+
+## Production Plant Data for Condition Monitoring (inIT-OWL, Kaggle)
+Tema: Confiabilidade e manutenção | Tipo: Dataset operacional (dados reais) | Licença: CC BY-SA | Link: https://www.kaggle.com/datasets/inIT-OWL/production-plant-data-for-condition-monitoring
+Dados de planta de produção industrial pra monitoramento de condição (série inIT-OWL)
+
+## VEGA Shrinkwrapper Run-to-Failure Data (inIT-OWL, Kaggle)
+Tema: Confiabilidade e manutenção | Tipo: Dataset operacional (dados reais) | Licença: CC BY-SA | Link: https://kaggle.com/inIT-OWL/vega-shrinkwrapper-runtofailure-data
+Dados de teste até falha de máquina shrinkwrapper VEGA
+
+## Fleet Preventative Maintenance & Repair Work Orders — City of Cincinnati
+Tema: Confiabilidade e manutenção | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://data.cincinnati-oh.gov/Thriving-Neighborhoods/Fleet-Preventative-Maintenance-Repair-Work-Orders/2a8x-bxjm
+Ordens de manutenção preventiva/corretiva de frota municipal desde jan/2008
+
+## Vulcanized Natural Rubber Properties
+Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/wnwykdkwx3/2
+Compostos com diferentes dosagens de enxofre e tempos de vulcanização
+
+## CELLO / Battery Manufacturing Datasets — NREL
+Tema: Materiais, corrosão e termodinâmica | Tipo: Dataset operacional (dados reais) | Licença: Licença aberta | Link: https://www.nrel.gov/energy-systems/battery-manufacturing-analysis.html
+Modelos energéticos taxa defeitos tempo ciclo parâmetros processo por etapa; dados agregados linhas piloto públicas
+
+## UCI Glass Identification Dataset
+Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://archive.ics.uci.edu/ml/datasets/Glass+Identification
+214 amostras com composição química de 7 tipos de vidro
+
+## WAAM Open Repository (Wire-Arc Additive Manufacturing)
+Tema: Materiais, corrosão e termodinâmica | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://doi.org/10.5281/zenodo.17608626
+Dados de manufatura aditiva
+
+## CORR-DATA — NACE-NIST Corrosion Data Program
+Tema: Materiais, corrosão e termodinâmica | Tipo: Base de dados institucional/governamental | Licença: Domínio público | Link: https://data.nist.gov/pdr/lps/54AE54FB37AC022DE0531A570681D4291851
+>24.000 registros de corrosão de ligas metálicas em diversos meios/ambientes químicos, programa conjunto NACE International + NIST (1982-1997)
+
+## FatigueData-AM2022
+Tema: Materiais, corrosão e termodinâmica | Tipo: Artigo/Metodologia | Licença: CC BY | Link: https://pubmed.ncbi.nlm.nih.gov/37127747
+pubmed.ncbi.nlm.nih.gov/37127747 | nature.com/articles/s41597-023-02150-x
+
+## FatigueData-CMA2022 (Zhang, Tang & Xu — Nature Sci Data)
+Tema: Materiais, corrosão e termodinâmica | Tipo: Artigo/Metodologia | Licença: CC BY | Link: https://nature.com/articles/s41597-023-02354-1
+272 datasets de fadiga de metallic glasses e MPEAs (S-N, ε-N, da/dN-ΔK)
+
+## ISO Store / Online Browsing Platform (OBP)
+Tema: Normas e padrões | Tipo: Catálogo/Datasheet comercial | Licença: Documento completo pago | Link: https://www.iso.org/obp/ui/
+Catálogo ISO; leitura gratuita de escopo/termos no OBP
+
+## IAEA PRIS
+Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://pris.iaea.org
+Dados globais de reatores nucleares (status projeto operação descomissionamento)
+
+## CAREX - Carcinogen Exposure Database
+Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.cdc.gov/niosh/topics/carex
+Estimativas de exposição a 139 carcinógenos por país e setor
+
+## NIOSH HHE - Lead Measurement Database
+Tema: Segurança e acidentes | Tipo: Dataset operacional (dados reais) | Licença: Dados abertos governamentais | Link: https://www.cdc.gov/niosh/data
+Resultados de medição de chumbo de 70+ relatórios HHE
+
+## NIOSH HHE - Noise Measurement Database
+Tema: Segurança e acidentes | Tipo: Dataset operacional (dados reais) | Licença: Dados abertos governamentais | Link: https://data.cdc.gov
+Resultados de medição de ruído de 77 relatórios HHE
+
+## ARIA - BARPI (com export completo)
+Tema: Segurança e acidentes | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.aria.developpement-durable.gouv.fr/le-barpi/la-base-de-donnees-aria
+60.000-63.000+ eventos na Franca e exterior; inventarios anuais; sinteses tematicas
+
+## Banco Central do Brasil - SGS (Sistema Gerenciador de Series Temporais)
+Tema: Economia, custos e mercado | Tipo: Software/Ferramenta | Licença: Dados abertos governamentais | Link: https://dadosabertos.bcb.gov.br/
+Portal de Dados Abertos do governo federal brasileiro (dadosabertos.bcb.gov.br), API REST publica sem chave (api.bcb.gov.br/dados/serie/...). Cobre cambio (USD/BRL), Selic, IPCA, indicadores de atividade - insumo direto pra CAPEX em moeda…
+
+## IPEADATA
+Tema: Economia, custos e mercado | Tipo: Relatório de mercado/preço | Licença: Dados abertos governamentais | Link: http://www.ipeadata.gov.br/
+Termos de uso oficiais (ipeadata.gov.br/iframe_direitouso.aspx): "conteudo e considerado informacao publica que pode ser livremente distribuida e copiada, resguardando-se a obrigatoriedade de citacao da fonte Ipeadata". Sem restricao de us…
+
+## ANP - Precos de Combustiveis e Derivados
+Tema: Economia, custos e mercado | Tipo: Relatório de mercado/preço | Licença: Dados abertos governamentais | Link: https://www.gov.br/anp/pt-br
+Pagina oficial ANP (preco.anp.gov.br) declara explicitamente: "E autorizada a reproducao total ou parcial dos dados publicados nesta pagina, mediante mencao obrigatoria da fonte (endereco eletronico e data de acesso) de forma clara e visiv…
+
+## IBGE - SIDRA (IPCA e indices de preco)
+Tema: Economia, custos e mercado | Tipo: Software/Ferramenta | Licença: Dados abertos governamentais | Link: https://sidra.ibge.gov.br/
+Parte da Infraestrutura Nacional de Dados Abertos (INDA) do governo federal brasileiro - API publica gratuita (servicodados.ibge.gov.br), documentada, sem chave. Politica de dados abertos do IBGE (Plano de Dados Abertos institucional) decl…
+
+## O*NET Production Database
+Tema: Mercado de trabalho | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://www.onetcenter.org
+923 ocupações O*NET-SOC com descritores de conhecimento habilidades e tarefas
+
+## Calcium Looping Carbon Capture Dataset — LUT University
+Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://zenodo.org/records/14671742
+79 casos simulados de injeção de Ca(OH)2 em processo de calcium looping: eficiências de captura, balanços de calor, perfis de temperatura
+
+## DOE Better Plants Program
+Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Dados abertos governamentais | Link: https://betterbuildingssolutioncenter.energy.gov/better-plants
+Métricas agregadas do programa Better Plants (consumo economias)
+
+## NOAA Storm Events Database
+Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Dados abertos governamentais | Link: https://www.ncei.noaa.gov
+Eventos climáticos severos nos EUA desde 1950 com localização e danos
+
+## NASA POWER
+Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Dados abertos governamentais | Link: https://power.larc.nasa.gov
+300+ parâmetros solares e meteorológicos para aplicações industriais
+
+## Industrial Assessment Centers Database
+Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://data.openei.org/submissions/281
+20.971 avaliações e 156.470 recomendações de eficiência
+
+## OEDI (Open Energy Data Initiative)
+Tema: Meio ambiente e emissões | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://openei.org/wiki/OEDI
+Dados abertos de energia do NREL
+
+## TianGong Life Cycle Data - Cement Production Process
+Tema: Meio ambiente e emissões | Tipo: Base científica (química/materiais) | Licença: Acesso aberto, licença não informada | Link: https://lcdn.tiangong.earth/datasetdetail/process.xhtml?uuid=45f4f2b7-3719-4733-ba67-5776e092bffd&version=00.01.005
+Dados de inventário de ciclo de vida (LCI) para o processo de produção de cimento, incluindo fluxos de entrada/saída e metadados, na rede TianGong Life Cycle Data Network.
+
+## SEEG Brasil — Sistema de Estimativas de Emissões e Remoções de GEE (Observatório do Clima)
+Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://seeg.eco.br/english/seeg-data/
+Emissões de GEE do Brasil por setor (Agropecuária, Energia, Mudança de Uso da Terra, Processos Industriais, Resíduos), 1970-atual, convertido em CO2e (fatores GWP/GTP dos relatórios IPCC AR2/AR4/AR5/AR6). Download em planilhas/CSV separada…
+
+## NIST CAD Models and STEP Files with PMI
+Tema: Automação e controle | Tipo: Norma/Padrão técnico | Licença: Dados abertos governamentais | Link: https://catalog.data.gov/dataset/nist-cad-models-and-step-files-with-pmi
+Modelos CAD e arquivos STEP com informações GD&T conforme ASME
+
+## EPA Facility Registry Service (FRS)
+Tema: Automação e controle | Tipo: Base de dados institucional/governamental | Licença: Dados abertos governamentais | Link: https://catalog.data.gov/dataset/epa-facility-registry-service-frs
+Registro de instalações industriais dos EUA com dados ambientais
+
+## BIM-Derived Synthetic Point Cloud Dataset
+Tema: Automação e controle | Tipo: Dataset sintético/simulado | Licença: Acesso aberto, licença não informada | Link: https://www.mdpi.com/2306-5729/11/1/16
+132 cenas e aproximadamente $$8.75 \times 10^9$$ pontos
+
+## CISA KEV Catalog
+Tema: Automação e controle | Tipo: Catálogo/Datasheet comercial | Licença: Acesso aberto, licença não informada | Link: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+Vulnerabilidades exploradas ativamente; disponível em CSV e JSON
+
+## Statistical Process Control Benchmark Dataset
+Tema: Automação e controle | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://zenodo.org/records/8249487
+Séries sintéticas `x.csv`, `y.csv` e metadados
+
+## Eclipse BaSyx Demo Data
+Tema: Automação e controle | Tipo: Software/Ferramenta | Licença: EPL | Link: https://git.eclipse.org/c/basyx/basyx.git/tree/reference-implementations/hmi2018-demonstrator-snapshot
+Código-fonte e demonstração do middleware BaSyx
+
+## EPA Facility Registry Service
+Tema: Automação e controle | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://catalog.data.gov/dataset/epa-facility-registry-service-frs-er_frp13
+Identificação e localização de instalações nos EUA
+
+## BaSyx PDF-to-AAS
+Tema: Automação e controle | Tipo: Software/Ferramenta | Licença: MIT | Link: https://github.com/eclipse-basyx/basyx-pdf-to-aas
+Conversão de PDFs técnicos para AAS
+
+## PerfCam Dataset
+Tema: Automação e controle | Tipo: Dataset operacional (dados reais) | Licença: Apache 2.0 (exceto pesos YOLO, AGPL) | Link: https://ieee-dataport.org/documents/experiments-dataset-perfcam-digital-twinning-production-lines-using-3d-gaussian-splatting
+Dataset para reconstrução 3D e tracking em linhas de produção
+
+## Pilot-Real-Calibrated Indoor Robotic IoT Benchmark Dataset
+Tema: Automação e controle | Tipo: Dataset operacional (dados reais) | Licença: CC BY | Link: https://doi.org/10.5281/zenodo.20346694
+Benchmark de IoT robótico indoor calibrado
+
+## Eurostat Recycling Patents Indicator
+Tema: Logística e cadeia de suprimentos | Tipo: Dataset operacional (dados reais) | Licença: Dados abertos governamentais | Link: https://ec.europa.eu/eurostat/cache/metadata/en/cei_cie020_esmsip2.htm
+Indicador Eurostat cei_cie020: mede o número de patentes relacionadas a reciclagem e matérias-primas secundárias, usando códigos da Cooperative Patent Classification (CPC). Conta por "famílias de patentes" (evita contagem dupla entre múlti…
+
+## Supplier Quality Analysis Dataset
+Tema: Logística e cadeia de suprimentos | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://learn.microsoft.com/power-bi/create-reports/sample-supplier-quality
+Amostra oficial "Supplier Quality Analysis" da Microsoft para Power BI, criada pela empresa obviEnce com dados reais anonimizados. Rastreia nº de defeitos e downtime causado, por fornecedor/planta/tipo de material (labels, packaging, carto…
+
+## Eurostat Circular Economy Monitoring Framework
+Tema: Logística e cadeia de suprimentos | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://ec.europa.eu/eurostat/web/circular-economy/monitoring-framework
+Framework revisado da Eurostat: 11 indicadores em 5 áreas temáticas (produção e consumo, gestão de resíduos, matérias-primas secundárias, competitividade e inovação, sustentabilidade global e resiliência) — versão anterior (2018) tinha só…
+
+## Footwear Manufacturing Warehouse Order Picking
+Tema: Logística e cadeia de suprimentos | Tipo: Base de dados institucional/governamental | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/pf2w725pw3/1
+Layout CAD, posições, pedidos, rotas e picking waves
+
+## Resistance Spot Welding Insights Dataset
+Tema: Manufatura e mecânica | Tipo: Imagem | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/rwh8kjzdch/3
+Dados de parâmetros infravermelho e imagens de superfície
+
+## QIT-CEMC
+Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://doi.org/10.6084/m9.figshare.27323346
+Dados de vida de fresas revestidas em Ti6Al4V
+
+## BSData
+Tema: Manufatura e mecânica | Tipo: Imagem | Licença: Acesso aberto, licença não informada | Link: https://radar.kit.edu/radar/en/dataset/JyTQstydAOIheMLN
+Superfícies — 1104 imagens com segmentação de instância (o conjunto de classificação, 21.853 patches, é outro registro do KIT, CC BY-NC 4.0, fora desta linha) | Defect Detection/Segmentation/Classification | Real Lab/Testbed, 2021
+
+## Fortune1 CNC Mill Dataset
+Tema: Manufatura e mecânica | Tipo: Áudio | Licença: Acesso aberto, licença não informada | Link: https://www.fordatis.fraunhofer.de/static/pdfjs/web/viewer.html?file=/bitstream/fordatis/348/1/20230926-JON-Documentation_Fortune1_CNC_mill_data.pdf
+Dados acústicos e de vibração para desgaste de ferramenta
+
+## REASSEMBLE
+Tema: Manufatura e mecânica | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://researchdata.tuwien.ac.at/records/0ewrv-8cb44
+4.551 demonstrações, 4.035 bem-sucedidas e 781 minutos
+
+## ARMBench - Amazon Robotic Pick-and-Place
+Tema: Manufatura e mecânica | Tipo: Artigo/Metodologia | Licença: Acesso aberto, licença não informada | Link: https://github.com/amzn/armbench
+Dataset large-scale para pick-and-place com anotações para percepção e detecção de defeitos
+
+## Ultrasonic Guided Wave Dataset - Wind Turbine Blade
+Tema: Manufatura e mecânica | Tipo: Artigo/Metodologia | Licença: CC BY | Link: https://doi.org/10.1061/JSENDH.STENG-14724
+Dataset de ondas guiadas por ultrassom em pás de turbina eólica
+
+## SPE Benchmark Reservoir Models (SPE1-10)
+Tema: Indústrias de processo | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://www.spe.org/web/csp/datasets/set02.htm
+Modelos benchmark de reservatórios da Society of Petroleum Engineers
+
+## PulpFiber
+Tema: Indústrias de processo | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://vincentarelbundock.github.io/Rdatasets/doc/robustbase/pulpfiber.html
+62 amostras e 8 variáveis de fibra e papel
+
+## BatteryML — Microsoft Research
+Tema: Indústrias de processo | Tipo: Software/Framework | Licença: Acesso aberto, licença não informada | Link: https://github.com/microsoft/BatteryML
+Plataforma open-source unificada para ML em degradação de baterias: 7 datasets públicos (CALCE, MATR, HUST, HNEI, SNL, RWTH, UL_PUR)
+
+## Erythromycin Fermentation Process Dataset
+Tema: Indústrias de processo | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://zenodo.org/records/14619074
+406 lotes, amostragem horária, média de 154 horas e 23 variáveis
+
+## Heat Generation for Clinker Production
+Tema: Indústrias de processo | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://sicv.acv.ibict.br/datasetdetail/process.xhtml?lang=en&uuid=30fbe6d2-7893-4a10-8573-3cef0cfaf719
+Dados de 2016–2017; produção anual de 70.000–90.000 t
+
+## Tailored Textiles Quality Control
+Tema: Indústrias de processo | Tipo: Imagem | Licença: Acesso aberto, licença não informada | Link: https://zenodo.org/records/7970596
+1.800 imagens, 6 classes e 300 imagens por classe
+
+## MATR Battery Dataset — Stanford / Severson et al.
+Tema: Indústrias de processo | Tipo: Artigo/Metodologia | Licença: Acesso aberto, licença não informada | Link: https://data.matr.io/1/
+124 células LiFePO4 (18650) com ciclos completos de carga/descarga até 80% SOH; diferentes políticas de carregamento rápido
+
+## NuSHRED — ERMETE-Lab (Politecnico di Milano)
+Tema: Indústrias de processo | Tipo: Software/Biblioteca | Licença: Acesso aberto, licença não informada | Link: https://github.com/ERMETE-Lab/NuSHRED
+Datasets de simulação de reatores nucleares: MSFR, DYNASTY, TRIGA Mark II, LRA-neutronics, RDA; reduced order modeling
+
+## CML — Construction Motion Data Library (Tian et al. 2022)
+Tema: Construção civil industrial | Tipo: Imagem | Licença: CC BY | Link: https://doi.org/10.6084/m9.figshare.20480787
+Biblioteca de dados de movimento (motion capture) relacionados a construção, 1.18 GB
+
+## SHEL5K (Otgonbold et al. 2022)
+Tema: Construção civil industrial | Tipo: Imagem | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/9rcv8mm682/4
+Dataset de detecção de capacete de segurança (Safety Helmet and Head Detection)
+
+## Construction Material Textual Dataset (Mengiste et al. 2024)
+Tema: Construção civil industrial | Tipo: Imagem | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/zv66h54b8j/1
+208 imagens de 7 condições de materiais de construção (parede CMU, concreto cinzelado, concreto, gesso, tela metálica, 1ª e 2ª camada de reboco)
+
+## Synthetic Rebar Dataset (Wang et al. 2023a, Mask R-CNN)
+Tema: Construção civil industrial | Tipo: Imagem | Licença: Acesso aberto, licença não informada | Link: https://github.com/whiesty/synthetic-datasets-for-rebar/releases/download/file/synthetic.dataset.for.rebar.zip
+2.500 imagens sintéticas de malha de ferragem (rebar) renderizadas via BIM+software de renderização, com anotação automática para segmentação de instância
+
+## Object Detection at Construction Sites (Na et al. 2024)
+Tema: Construção civil industrial | Tipo: Imagem | Licença: Acesso aberto, licença não informada | Link: https://data.mendeley.com/datasets/rz8723t6d7/1
+87.766 imagens extraídas de vídeo contínuo (6 meses) de um canteiro de obras de terraplenagem na Coreia do Sul, 856.485 objetos anotados, 12 tipos de maquinário pesado
+
+## Open Access Solid-State Battery Cell Database (Joule)
+Tema: Materiais, corrosão e termodinâmica | Tipo: Dados estruturados | Licença: Acesso aberto, licença não informada | Link: https://www.cell.com/joule/fulltext/S2542-4351(26)00279-5
+Banco de dados aberto de células de bateria de estado sólido: 245 células, >40.000 pontos de dado, 167 colunas com ontologia própria (inclui tipos "não reportado"/"não aplicável"), desenhado pra visualização/busca/análise/extração por IA
+
+## Biomass characterization (GICO project) — Zenodo
+Tema: Química e materiais | Tipo: Dataset operacional (dados reais) | Licença: CC BY | Link: https://zenodo.org/records/6957358
+Analises imediata e elementar, teor de S e Cl e poder calorifico de residuos de biomassa selecionados do projeto GICO (1 XLSX, 27,7 kB)
+
+## BIO4AFRICA — Characterization of biomass types (Dataset1) — Zenodo
+Tema: Química e materiais | Tipo: Dataset operacional (dados reais) | Licença: CC BY | Link: https://zenodo.org/records/14917406
+Caracterizacao de biomassas de pilotos (Gana, Senegal, Costa do Marfim): poder calorifico, composicao bioquimica (celulose, hemicelulose, lignina, extrativos...), analise imediata e elementar, fusao de cinzas (3 XLSX, 369 kB)
+
+## Compressor Maps (Kurzke Consulting): mapas em formato GasTurb e NPSS
+Tema: Equipamentos e datasheets | Tipo: Dados de referência representativos (demonstrativos, não medição) | Licença: CC BY | Link: https://www.kurzke-consulting.de/my-products/8-compressor-maps.html
+14 mapas de compressor e fan para download (GasTurb e NPSS), vários estendidos até 1% da rotação de projeto. São de turbina a gás e aeronáuticos; só 2 radiais (razão de pressão 5 e 10,5) se aproximam de compressor de processo. Serve a méto…
+
+## Planta de destilação contínua com anomalias (Zenodo 17628963; artigo Scientific Data s41597-026-08308-7)
+Tema: Confiabilidade e manutenção | Tipo: Dataset operacional (dados reais) | Licença: CC BY | Link: https://zenodo.org/records/17628963
+Registro Zenodo v1 (17/11/2025; alterado em 05/08/2026): experimentos em planta de destilação contínua com anomalias. O registro declara 28 experimentos e 630 h; o artigo (Scientific Data, DOI 10.1038/s41597-026-08308-7, 01/10/2026) diz ce…
+
+## Bearings with Varying Degradation Behaviors (Esslingen, simulado) e modelo de simulação
+Tema: Confiabilidade e manutenção | Tipo: Dataset sintético/simulado | Licença: CC BY | Link: https://www.kaggle.com/datasets/prognosticshse/bearings-with-varying-degradation-behaviors
+Dados SINTÉTICOS de rolamentos (run-to-failure, sinais de vibração) gerados pelo modelo de simulação holístico da degradação temporal de rolamentos (Mauthe, Hagmeyer e Zeiler, ESREL SRA-E 2025, artigo P8028, que cita as duas URLs). Modelo:…
+
+## Vibration data for a ten, eight and six DOF gearbox model (Univ. of Pretoria, Figshare)
+Tema: Confiabilidade e manutenção | Tipo: Dataset sintético/simulado | Licença: CC BY | Link: https://researchdata.up.ac.za/articles/dataset/Vibration_data_for_a_ten_eight_and_six_DOF_gearbox_model/19149077
+Dados SIMULADOS de vibração de modelos de caixa de engrenagens de 10, 8 e 6 graus de liberdade (depósito de 2022-02-18). Os arquivos de dados estão sob EMBARGO PERMANENTE: não são baixáveis hoje. Sintético
+
+## PHMSA — Distribution, Transmission & Gathering, LNG and Liquid Accident and Incident Data (EUA)
+Tema: Segurança e acidentes | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://www.phmsa.dot.gov/data-and-statistics/pipeline/distribution-transmission-gathering-lng-and-liquid-accident-and-incident-data
+Relatórios de incidentes/acidentes enviados por operadores de dutos ao PHMSA (49 CFR Partes 191 e 195): distribuição de gás, transmissão e coleta de gás, líquidos perigosos e LNG, em ZIPs por sistema e período (desde 1970; LNG desde 2011).…
+
+## Power transformer data for fault diagnosis (Mendeley Data 98f4z3f8tx, TEC Costa Rica)
+Tema: Confiabilidade e manutenção | Tipo: Dataset operacional (dados reais) | Licença: CC BY | Link: https://data.mendeley.com/datasets/98f4z3f8tx/2
+Dados de análise de gases dissolvidos no óleo de transformadores de potência reais, coletados e organizados ao longo de vários anos de serviço, para treinar modelos de diagnóstico de falha (Mendeley Data, versão 2 de 09/02/2026, DOI 10.176…
+
+## Kelmarsh wind farm data (Cubico, UK; Zenodo 16807551, v4 de 12/08/2025)
+Tema: Indústrias de processo | Tipo: Dataset operacional (dados reais) | Licença: CC BY | Link: https://zenodo.org/records/16807551
+Dados reais de operação do parque eólico de Kelmarsh (UK): SCADA e eventos de 10 minutos de 6 Senvion MM92, 2016 a 2024 (extraídos do SCADA secundário Greenbyte; nem todos os sinais cobrem todo o período), mapeamento de sinais, dados estát…
+
+## Penmanshiel wind farm data (Cubico, UK; Zenodo 16807304, v3 de 13/08/2025)
+Tema: Indústrias de processo | Tipo: Dataset operacional (dados reais) | Licença: CC BY | Link: https://zenodo.org/records/16807304
+Dados reais de operação do parque eólico de Penmanshiel (UK): SCADA e eventos de 10 minutos de 14 Senvion MM82 (sem a turbina WT03), 2016 a 2024 (SCADA secundário Greenbyte; nem todos os sinais cobrem todo o período), mapeamento de sinais,…
+
+## UK Power Station Transformer Dissolved Gas Analysis Data 2010-2015 (Zenodo 5796243; Lewis, Wild, Allcock)
+Tema: Confiabilidade e manutenção | Tipo: Dataset operacional (dados reais) | Licença: CC BY | Link: https://zenodo.org/records/5796243
+Registros reais de análise de gases dissolvidos (DGA) no óleo de 13 transformadores de usinas do Reino Unido, em períodos variados entre 2010 e 2015; dados coletados pela EDF Energy Nuclear Generation (Lewis, Imperial College London; Wild,…
+
+## Simulated chiller plant data sets (LBNL Fault Detection and Diagnostics Datasets)
+Tema: Equipamentos e datasheets | Tipo: Dataset sintético/simulado | Licença: CC BY | Link: https://faultdetection.lbl.gov/dataset/simulated-chiller-plant/
+Dados operacionais de uma planta de chillers SIMULADA (co-simulação EnergyPlus-Modelica) que atende um edifício de 12 andares (Chicago): 3 chillers no circuito primário, circuito secundário para as AHUs e circuito de água de condensação co…
+
+## OGI Performance Study Dataset (EPA ORD; METEC, Colorado State University)
+Tema: Meio ambiente e emissões | Tipo: Base de dados institucional/governamental | Licença: Domínio público | Link: https://doi.org/10.23719/1506107
+Resultados de um ensaio controlado de detecção de vazamentos de metano e COVs por imagem óptica de gás (OGI), feito no METEC da Colorado State University: vazamentos simulados de gás natural em equipamento de produção de óleo e gás (remont…
+
+## Optical Gas Imaging Survey of Oil and Gas Wells in the Uinta Basin, Utah (Utah State University; Lyman, Tran, Mansfield)
+Tema: Meio ambiente e emissões | Tipo: Dataset operacional (dados reais) | Licença: Acesso aberto, licença não informada | Link: https://digitalcommons.usu.edu/all_datasets/82
+Exemplos de vídeos OGI (câmera infravermelha de gás) de campo na Bacia de Uinta (Utah), coleta de 26/02 a 06/06/2018. Pela lista de arquivos da página: 7 vídeos com tamanho de vídeo (1 de pluma real de equipamento de poço, em solo, 43,9 MB…
